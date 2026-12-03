@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:53:22.184365Z",
+  "generated_at": "2026-12-03T17:02:43.534468Z",
   "league_phase_matchdays": 8,
   "top_auto_r16": 8,
   "top_playoff_cutoff": 24,
@@ -17,10 +17,10 @@
       "ga": 8,
       "clean_sheets": 0,
       "points": 15,
-      "seed_elo": 2228,
-      "elo": 2246,
-      "elo_change": 18,
-      "form_adjustment": 150,
+      "seed_elo": 2239,
+      "elo": 2256,
+      "elo_change": 17,
+      "form_adjustment": 161,
       "remaining": 3,
       "max_points": 24,
       "min_points": 15,
@@ -34,8 +34,8 @@
       },
       "prob_top8": 1.0,
       "prob_top24": 1.0,
-      "prob_final": 0.347,
-      "prob_champion": 0.221,
+      "prob_final": 0.364,
+      "prob_champion": 0.233,
       "status_top8": "alive",
       "status_top24": "clinched",
       "rank": 1
@@ -52,8 +52,8 @@
       "clean_sheets": 1,
       "points": 13,
       "seed_elo": 2211,
-      "elo": 2223,
-      "elo_change": 12,
+      "elo": 2224,
+      "elo_change": 13,
       "form_adjustment": 183,
       "remaining": 3,
       "max_points": 22,
@@ -68,8 +68,8 @@
       },
       "prob_top8": 0.999,
       "prob_top24": 1.0,
-      "prob_final": 0.311,
-      "prob_champion": 0.187,
+      "prob_final": 0.303,
+      "prob_champion": 0.175,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 2
@@ -102,7 +102,7 @@
       },
       "prob_top8": 0.066,
       "prob_top24": 1.0,
-      "prob_final": 0.0,
+      "prob_final": 0.001,
       "prob_champion": 0.0,
       "status_top8": "alive",
       "status_top24": "alive",
@@ -119,10 +119,10 @@
       "ga": 7,
       "clean_sheets": 1,
       "points": 12,
-      "seed_elo": 2168,
-      "elo": 2167,
+      "seed_elo": 2176,
+      "elo": 2175,
       "elo_change": -1,
-      "form_adjustment": 215,
+      "form_adjustment": 223,
       "remaining": 3,
       "max_points": 21,
       "min_points": 12,
@@ -136,8 +136,8 @@
       },
       "prob_top8": 0.967,
       "prob_top24": 1.0,
-      "prob_final": 0.209,
-      "prob_champion": 0.103,
+      "prob_final": 0.217,
+      "prob_champion": 0.108,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 4
@@ -153,10 +153,10 @@
       "ga": 10,
       "clean_sheets": 1,
       "points": 12,
-      "seed_elo": 2111,
-      "elo": 2108,
-      "elo_change": -3,
-      "form_adjustment": 91,
+      "seed_elo": 2130,
+      "elo": 2125,
+      "elo_change": -5,
+      "form_adjustment": 110,
       "remaining": 3,
       "max_points": 21,
       "min_points": 12,
@@ -168,10 +168,10 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.908,
+      "prob_top8": 0.922,
       "prob_top24": 1.0,
-      "prob_final": 0.137,
-      "prob_champion": 0.057,
+      "prob_final": 0.151,
+      "prob_champion": 0.065,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 5
@@ -187,10 +187,10 @@
       "ga": 6,
       "clean_sheets": 2,
       "points": 12,
-      "seed_elo": 1883,
-      "elo": 1914,
+      "seed_elo": 1886,
+      "elo": 1917,
       "elo_change": 31,
-      "form_adjustment": 85,
+      "form_adjustment": 88,
       "remaining": 3,
       "max_points": 21,
       "min_points": 12,
@@ -202,9 +202,9 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.304,
+      "prob_top8": 0.333,
       "prob_top24": 1.0,
-      "prob_final": 0.015,
+      "prob_final": 0.014,
       "prob_champion": 0.003,
       "status_top8": "alive",
       "status_top24": "alive",
@@ -221,10 +221,10 @@
       "ga": 4,
       "clean_sheets": 2,
       "points": 11,
-      "seed_elo": 2181,
-      "elo": 2183,
-      "elo_change": 2,
-      "form_adjustment": 205,
+      "seed_elo": 2161,
+      "elo": 2165,
+      "elo_change": 4,
+      "form_adjustment": 185,
       "remaining": 3,
       "max_points": 20,
       "min_points": 11,
@@ -236,10 +236,10 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.838,
+      "prob_top8": 0.808,
       "prob_top24": 1.0,
-      "prob_final": 0.229,
-      "prob_champion": 0.119,
+      "prob_final": 0.204,
+      "prob_champion": 0.099,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 7
@@ -255,10 +255,10 @@
       "ga": 9,
       "clean_sheets": 1,
       "points": 10,
-      "seed_elo": 2109,
-      "elo": 2106,
-      "elo_change": -3,
-      "form_adjustment": 107,
+      "seed_elo": 2127,
+      "elo": 2123,
+      "elo_change": -4,
+      "form_adjustment": 125,
       "remaining": 3,
       "max_points": 19,
       "min_points": 10,
@@ -270,10 +270,10 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.698,
+      "prob_top8": 0.719,
       "prob_top24": 1.0,
-      "prob_final": 0.128,
-      "prob_champion": 0.051,
+      "prob_final": 0.145,
+      "prob_champion": 0.066,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 8
@@ -304,8 +304,8 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.034,
-      "prob_top24": 0.991,
+      "prob_top8": 0.033,
+      "prob_top24": 0.992,
       "prob_final": 0.009,
       "prob_champion": 0.002,
       "status_top8": "alive",
@@ -324,8 +324,8 @@
       "clean_sheets": 0,
       "points": 10,
       "seed_elo": 2042,
-      "elo": 2041,
-      "elo_change": -1,
+      "elo": 2040,
+      "elo_change": -2,
       "form_adjustment": 139,
       "remaining": 3,
       "max_points": 19,
@@ -338,10 +338,10 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.554,
+      "prob_top8": 0.548,
       "prob_top24": 1.0,
-      "prob_final": 0.067,
-      "prob_champion": 0.022,
+      "prob_final": 0.065,
+      "prob_champion": 0.021,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 10
@@ -357,10 +357,10 @@
       "ga": 7,
       "clean_sheets": 1,
       "points": 9,
-      "seed_elo": 1809,
-      "elo": 1816,
-      "elo_change": 7,
-      "form_adjustment": -23,
+      "seed_elo": 1837,
+      "elo": 1841,
+      "elo_change": 4,
+      "form_adjustment": 5,
       "remaining": 3,
       "max_points": 18,
       "min_points": 9,
@@ -372,10 +372,10 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.042,
-      "prob_top24": 0.96,
-      "prob_final": 0.002,
-      "prob_champion": 0.0,
+      "prob_top8": 0.054,
+      "prob_top24": 0.967,
+      "prob_final": 0.004,
+      "prob_champion": 0.001,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 11
@@ -406,10 +406,10 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.404,
+      "prob_top8": 0.383,
       "prob_top24": 0.999,
-      "prob_final": 0.144,
-      "prob_champion": 0.062,
+      "prob_final": 0.135,
+      "prob_champion": 0.058,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 12
@@ -426,8 +426,8 @@
       "clean_sheets": 1,
       "points": 9,
       "seed_elo": 1801,
-      "elo": 1823,
-      "elo_change": 22,
+      "elo": 1824,
+      "elo_change": 23,
       "form_adjustment": 0,
       "remaining": 3,
       "max_points": 18,
@@ -440,9 +440,9 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.218,
-      "prob_top24": 0.985,
-      "prob_final": 0.004,
+      "prob_top8": 0.213,
+      "prob_top24": 0.983,
+      "prob_final": 0.003,
       "prob_champion": 0.0,
       "status_top8": "alive",
       "status_top24": "alive",
@@ -460,8 +460,8 @@
       "clean_sheets": 2,
       "points": 9,
       "seed_elo": 1686,
-      "elo": 1717,
-      "elo_change": 31,
+      "elo": 1718,
+      "elo_change": 32,
       "form_adjustment": 0,
       "remaining": 3,
       "max_points": 18,
@@ -475,8 +475,8 @@
         "score": null
       },
       "prob_top8": 0.007,
-      "prob_top24": 0.892,
-      "prob_final": 0.0,
+      "prob_top24": 0.888,
+      "prob_final": 0.001,
       "prob_champion": 0.0,
       "status_top8": "alive",
       "status_top24": "alive",
@@ -494,8 +494,8 @@
       "clean_sheets": 2,
       "points": 8,
       "seed_elo": 2213,
-      "elo": 2191,
-      "elo_change": -22,
+      "elo": 2190,
+      "elo_change": -23,
       "form_adjustment": 123,
       "remaining": 3,
       "max_points": 17,
@@ -508,10 +508,10 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.759,
+      "prob_top8": 0.761,
       "prob_top24": 1.0,
-      "prob_final": 0.238,
-      "prob_champion": 0.125,
+      "prob_final": 0.241,
+      "prob_champion": 0.128,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 15
@@ -528,8 +528,8 @@
       "clean_sheets": 1,
       "points": 8,
       "seed_elo": 1731,
-      "elo": 1758,
-      "elo_change": 27,
+      "elo": 1759,
+      "elo_change": 28,
       "form_adjustment": 0,
       "remaining": 3,
       "max_points": 17,
@@ -542,8 +542,8 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.013,
-      "prob_top24": 0.829,
+      "prob_top8": 0.015,
+      "prob_top24": 0.839,
       "prob_final": 0.001,
       "prob_champion": 0.0,
       "status_top8": "alive",
@@ -577,7 +577,7 @@
         "score": null
       },
       "prob_top8": 0.001,
-      "prob_top24": 0.424,
+      "prob_top24": 0.428,
       "prob_final": 0.0,
       "prob_champion": 0.0,
       "status_top8": "alive",
@@ -595,10 +595,10 @@
       "ga": 5,
       "clean_sheets": 2,
       "points": 7,
-      "seed_elo": 2080,
-      "elo": 2056,
-      "elo_change": -24,
-      "form_adjustment": 161,
+      "seed_elo": 2059,
+      "elo": 2038,
+      "elo_change": -21,
+      "form_adjustment": 140,
       "remaining": 3,
       "max_points": 16,
       "min_points": 7,
@@ -610,10 +610,10 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.161,
-      "prob_top24": 0.983,
-      "prob_final": 0.066,
-      "prob_champion": 0.022,
+      "prob_top8": 0.143,
+      "prob_top24": 0.98,
+      "prob_final": 0.057,
+      "prob_champion": 0.018,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 18
@@ -629,10 +629,10 @@
       "ga": 10,
       "clean_sheets": 1,
       "points": 7,
-      "seed_elo": 1670,
-      "elo": 1692,
+      "seed_elo": 1661,
+      "elo": 1683,
       "elo_change": 22,
-      "form_adjustment": -136,
+      "form_adjustment": -145,
       "remaining": 3,
       "max_points": 16,
       "min_points": 7,
@@ -644,8 +644,8 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.002,
-      "prob_top24": 0.467,
+      "prob_top8": 0.001,
+      "prob_top24": 0.445,
       "prob_final": 0.0,
       "prob_champion": 0.0,
       "status_top8": "alive",
@@ -678,9 +678,9 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.005,
-      "prob_top24": 0.631,
-      "prob_final": 0.0,
+      "prob_top8": 0.006,
+      "prob_top24": 0.625,
+      "prob_final": 0.001,
       "prob_champion": 0.0,
       "status_top8": "alive",
       "status_top24": "alive",
@@ -713,7 +713,7 @@
         "score": null
       },
       "prob_top8": 0.0,
-      "prob_top24": 0.158,
+      "prob_top24": 0.154,
       "prob_final": 0.0,
       "prob_champion": 0.0,
       "status_top8": "alive",
@@ -746,10 +746,10 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.014,
-      "prob_top24": 0.951,
-      "prob_final": 0.035,
-      "prob_champion": 0.011,
+      "prob_top8": 0.013,
+      "prob_top24": 0.95,
+      "prob_final": 0.034,
+      "prob_champion": 0.008,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 22
@@ -780,8 +780,8 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.001,
-      "prob_top24": 0.741,
+      "prob_top8": 0.002,
+      "prob_top24": 0.753,
       "prob_final": 0.003,
       "prob_champion": 0.001,
       "status_top8": "alive",
@@ -799,10 +799,10 @@
       "ga": 14,
       "clean_sheets": 1,
       "points": 6,
-      "seed_elo": 1723,
-      "elo": 1738,
+      "seed_elo": 1724,
+      "elo": 1739,
       "elo_change": 15,
-      "form_adjustment": -13,
+      "form_adjustment": -12,
       "remaining": 3,
       "max_points": 15,
       "min_points": 6,
@@ -815,7 +815,7 @@
         "score": null
       },
       "prob_top8": 0.002,
-      "prob_top24": 0.785,
+      "prob_top24": 0.79,
       "prob_final": 0.001,
       "prob_champion": 0.0,
       "status_top8": "alive",
@@ -848,10 +848,10 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.003,
-      "prob_top24": 0.935,
-      "prob_final": 0.041,
-      "prob_champion": 0.011,
+      "prob_top8": 0.004,
+      "prob_top24": 0.934,
+      "prob_final": 0.038,
+      "prob_champion": 0.012,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 25
@@ -883,7 +883,7 @@
         "score": null
       },
       "prob_top8": 0.0,
-      "prob_top24": 0.079,
+      "prob_top24": 0.075,
       "prob_final": 0.0,
       "prob_champion": 0.0,
       "status_top8": "alive",
@@ -952,7 +952,7 @@
       },
       "prob_top8": 0.0,
       "prob_top24": 0.645,
-      "prob_final": 0.0,
+      "prob_final": 0.001,
       "prob_champion": 0.0,
       "status_top8": "alive",
       "status_top24": "alive",
@@ -985,7 +985,7 @@
         "score": null
       },
       "prob_top8": 0.0,
-      "prob_top24": 0.458,
+      "prob_top24": 0.454,
       "prob_final": 0.001,
       "prob_champion": 0.0,
       "status_top8": "alive",
@@ -1004,8 +1004,8 @@
       "clean_sheets": 1,
       "points": 4,
       "seed_elo": 1934,
-      "elo": 1912,
-      "elo_change": -22,
+      "elo": 1913,
+      "elo_change": -21,
       "form_adjustment": 149,
       "remaining": 3,
       "max_points": 13,
@@ -1019,9 +1019,9 @@
         "score": null
       },
       "prob_top8": 0.0,
-      "prob_top24": 0.714,
+      "prob_top24": 0.719,
       "prob_final": 0.007,
-      "prob_champion": 0.002,
+      "prob_champion": 0.001,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 30
@@ -1072,8 +1072,8 @@
       "clean_sheets": 0,
       "points": 3,
       "seed_elo": 1864,
-      "elo": 1844,
-      "elo_change": -20,
+      "elo": 1845,
+      "elo_change": -19,
       "form_adjustment": 80,
       "remaining": 3,
       "max_points": 12,
@@ -1087,7 +1087,7 @@
         "score": null
       },
       "prob_top8": 0.0,
-      "prob_top24": 0.329,
+      "prob_top24": 0.334,
       "prob_final": 0.001,
       "prob_champion": 0.0,
       "status_top8": "alive",
@@ -1155,7 +1155,7 @@
         "score": null
       },
       "prob_top8": 0.0,
-      "prob_top24": 0.001,
+      "prob_top24": 0.002,
       "prob_final": 0.0,
       "prob_champion": 0.0,
       "status_top8": "alive",
@@ -2050,9 +2050,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.764,
-        "draw": 0.15,
-        "away": 0.086
+        "home": 0.766,
+        "draw": 0.149,
+        "away": 0.085
       }
     },
     {
@@ -2076,9 +2076,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.554,
-        "draw": 0.252,
-        "away": 0.194
+        "home": 0.541,
+        "draw": 0.257,
+        "away": 0.202
       }
     },
     {
@@ -2089,9 +2089,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.065,
-        "draw": 0.121,
-        "away": 0.814
+        "home": 0.074,
+        "draw": 0.135,
+        "away": 0.791
       }
     },
     {
@@ -2115,9 +2115,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.362,
+        "home": 0.361,
         "draw": 0.299,
-        "away": 0.338
+        "away": 0.34
       }
     },
     {
@@ -2128,9 +2128,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.628,
+        "home": 0.629,
         "draw": 0.221,
-        "away": 0.151
+        "away": 0.15
       }
     },
     {
@@ -2141,9 +2141,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.244,
-        "draw": 0.278,
-        "away": 0.478
+        "home": 0.234,
+        "draw": 0.274,
+        "away": 0.492
       }
     },
     {
@@ -2154,9 +2154,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.277,
+        "home": 0.276,
         "draw": 0.288,
-        "away": 0.435
+        "away": 0.436
       }
     },
     {
@@ -2167,9 +2167,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.74,
-        "draw": 0.164,
-        "away": 0.096
+        "home": 0.744,
+        "draw": 0.162,
+        "away": 0.095
       }
     },
     {
@@ -2193,9 +2193,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.361,
-        "draw": 0.299,
-        "away": 0.339
+        "home": 0.321,
+        "draw": 0.297,
+        "away": 0.382
       }
     },
     {
@@ -2206,9 +2206,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.33,
+        "home": 0.329,
         "draw": 0.298,
-        "away": 0.372
+        "away": 0.373
       }
     },
     {
@@ -2219,9 +2219,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.254,
-        "draw": 0.281,
-        "away": 0.464
+        "home": 0.277,
+        "draw": 0.289,
+        "away": 0.434
       }
     },
     {
@@ -2232,9 +2232,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.618,
-        "draw": 0.226,
-        "away": 0.156
+        "home": 0.641,
+        "draw": 0.215,
+        "away": 0.144
       }
     },
     {
@@ -2247,7 +2247,7 @@
       "odds": {
         "home": 0.196,
         "draw": 0.254,
-        "away": 0.551
+        "away": 0.55
       }
     },
     {
@@ -2258,9 +2258,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.238,
+        "home": 0.237,
         "draw": 0.275,
-        "away": 0.487
+        "away": 0.489
       }
     },
     {
@@ -2284,9 +2284,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.123,
-        "draw": 0.195,
-        "away": 0.683
+        "home": 0.135,
+        "draw": 0.207,
+        "away": 0.657
       }
     },
     {
@@ -2297,9 +2297,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.274,
+        "home": 0.275,
         "draw": 0.288,
-        "away": 0.438
+        "away": 0.437
       }
     },
     {
@@ -2310,7 +2310,7 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.976,
+        "home": 0.978,
         "draw": 0.015,
         "away": 0.008
       }
@@ -2323,9 +2323,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.485,
-        "draw": 0.276,
-        "away": 0.239
+        "home": 0.459,
+        "draw": 0.283,
+        "away": 0.258
       }
     },
     {
@@ -2336,9 +2336,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.186,
-        "draw": 0.248,
-        "away": 0.566
+        "home": 0.185,
+        "draw": 0.247,
+        "away": 0.568
       }
     },
     {
@@ -2349,9 +2349,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.172,
-        "draw": 0.238,
-        "away": 0.59
+        "home": 0.196,
+        "draw": 0.254,
+        "away": 0.551
       }
     },
     {
@@ -2375,8 +2375,8 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.887,
-        "draw": 0.075,
+        "home": 0.888,
+        "draw": 0.074,
         "away": 0.038
       }
     },
@@ -2402,7 +2402,7 @@
       "score": null,
       "odds": {
         "home": 0.489,
-        "draw": 0.274,
+        "draw": 0.275,
         "away": 0.236
       }
     },
@@ -2427,9 +2427,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.032,
-        "draw": 0.063,
-        "away": 0.906
+        "home": 0.029,
+        "draw": 0.057,
+        "away": 0.914
       }
     },
     {
@@ -2440,9 +2440,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.141,
-        "draw": 0.212,
-        "away": 0.647
+        "home": 0.135,
+        "draw": 0.207,
+        "away": 0.658
       }
     },
     {
@@ -2454,8 +2454,8 @@
       "score": null,
       "odds": {
         "home": 0.038,
-        "draw": 0.075,
-        "away": 0.887
+        "draw": 0.074,
+        "away": 0.888
       }
     },
     {
@@ -2466,9 +2466,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.137,
-        "draw": 0.209,
-        "away": 0.654
+        "home": 0.153,
+        "draw": 0.223,
+        "away": 0.624
       }
     },
     {
@@ -2479,9 +2479,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.039,
-        "draw": 0.077,
-        "away": 0.884
+        "home": 0.038,
+        "draw": 0.074,
+        "away": 0.888
       }
     },
     {
@@ -2494,7 +2494,7 @@
       "odds": {
         "home": 0.08,
         "draw": 0.142,
-        "away": 0.779
+        "away": 0.778
       }
     },
     {
@@ -2505,8 +2505,8 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.654,
-        "draw": 0.209,
+        "home": 0.655,
+        "draw": 0.208,
         "away": 0.137
       }
     },
@@ -2518,9 +2518,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.033,
-        "draw": 0.066,
-        "away": 0.901
+        "home": 0.032,
+        "draw": 0.062,
+        "away": 0.906
       }
     },
     {
@@ -2531,9 +2531,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.748,
-        "draw": 0.159,
-        "away": 0.092
+        "home": 0.766,
+        "draw": 0.149,
+        "away": 0.085
       }
     },
     {
@@ -2557,9 +2557,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.928,
-        "draw": 0.048,
-        "away": 0.024
+        "home": 0.931,
+        "draw": 0.046,
+        "away": 0.023
       }
     },
     {
@@ -2570,9 +2570,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.841,
-        "draw": 0.104,
-        "away": 0.055
+        "home": 0.824,
+        "draw": 0.115,
+        "away": 0.061
       }
     },
     {
@@ -2596,9 +2596,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.957,
-        "draw": 0.029,
-        "away": 0.015
+        "home": 0.961,
+        "draw": 0.026,
+        "away": 0.013
       }
     },
     {
@@ -2609,8 +2609,8 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.978,
-        "draw": 0.014,
+        "home": 0.976,
+        "draw": 0.016,
         "away": 0.008
       }
     },
@@ -2622,9 +2622,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.822,
-        "draw": 0.116,
-        "away": 0.062
+        "home": 0.819,
+        "draw": 0.118,
+        "away": 0.063
       }
     },
     {
@@ -2635,9 +2635,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.547,
-        "draw": 0.255,
-        "away": 0.198
+        "home": 0.549,
+        "draw": 0.254,
+        "away": 0.197
       }
     },
     {
@@ -2661,9 +2661,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.218,
-        "draw": 0.266,
-        "away": 0.516
+        "home": 0.192,
+        "draw": 0.252,
+        "away": 0.556
       }
     },
     {
@@ -2675,7 +2675,7 @@
       "score": null,
       "odds": {
         "home": 0.728,
-        "draw": 0.171,
+        "draw": 0.17,
         "away": 0.101
       }
     },
@@ -2689,7 +2689,7 @@
       "odds": {
         "home": 0.066,
         "draw": 0.122,
-        "away": 0.812
+        "away": 0.813
       }
     },
     {
@@ -2700,9 +2700,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.532,
-        "draw": 0.261,
-        "away": 0.208
+        "home": 0.546,
+        "draw": 0.255,
+        "away": 0.198
       }
     },
     {
@@ -2726,7 +2726,7 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.458,
+        "home": 0.457,
         "draw": 0.283,
         "away": 0.259
       }
@@ -2739,9 +2739,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.767,
+        "home": 0.766,
         "draw": 0.149,
-        "away": 0.084
+        "away": 0.085
       }
     }
   ],
@@ -2759,8 +2759,8 @@
       "label": "Champions Path \u2014 CP2",
       "a": "Slovan Bratislava",
       "b": "Mjallby AIF",
-      "prob_a": 0.839,
-      "prob_b": 0.161,
+      "prob_a": 0.832,
+      "prob_b": 0.168,
       "leg_note": "Slovan Bratislava 2-1 Mjallby AIF",
       "resolved": false
     },
@@ -2768,8 +2768,8 @@
       "label": "Champions Path \u2014 CP3",
       "a": "Kairat Almaty",
       "b": "Levski Sofia",
-      "prob_a": 0.311,
-      "prob_b": 0.689,
+      "prob_a": 0.302,
+      "prob_b": 0.698,
       "leg_note": "Levski Sofia 1-0 Kairat Almaty",
       "resolved": false
     },
@@ -2786,8 +2786,8 @@
       "label": "Champions Path \u2014 CP5",
       "a": "NK Celje",
       "b": "Ararat-Armenia",
-      "prob_a": 0.359,
-      "prob_b": 0.641,
+      "prob_a": 0.354,
+      "prob_b": 0.646,
       "leg_note": "Ararat-Armenia 2-1 NK Celje",
       "resolved": false
     },
@@ -2804,8 +2804,8 @@
       "label": "League Path \u2014 LP1",
       "a": "Olympiacos",
       "b": "NEC Nijmegen",
-      "prob_a": 0.766,
-      "prob_b": 0.234,
+      "prob_a": 0.768,
+      "prob_b": 0.232,
       "leg_note": "Olympiacos 0-0 NEC Nijmegen",
       "resolved": false
     },
@@ -2813,8 +2813,8 @@
       "label": "League Path \u2014 LP2",
       "a": "Bodo/Glimt",
       "b": "Union Saint-Gilloise",
-      "prob_a": 0.593,
-      "prob_b": 0.407,
+      "prob_a": 0.596,
+      "prob_b": 0.404,
       "leg_note": "Bodo/Glimt 3-3 Union Saint-Gilloise",
       "resolved": false
     },
@@ -2822,8 +2822,8 @@
       "label": "League Path \u2014 LP3",
       "a": "Fenerbahce",
       "b": "Sturm Graz",
-      "prob_a": 0.667,
-      "prob_b": 0.333,
+      "prob_a": 0.683,
+      "prob_b": 0.317,
       "leg_note": "Fenerbahce 0-0 Sturm Graz",
       "resolved": false
     },
@@ -2841,8 +2841,8 @@
     {
       "name": "Real Madrid",
       "coefficient": 144.5,
-      "form_adjustment": 150,
-      "elo": 2228,
+      "form_adjustment": 161,
+      "elo": 2239,
       "rank": 1
     },
     {
@@ -2860,17 +2860,17 @@
       "rank": 3
     },
     {
-      "name": "Arsenal",
-      "coefficient": 119.0,
-      "form_adjustment": 205,
-      "elo": 2181,
+      "name": "Barcelona",
+      "coefficient": 113.25,
+      "form_adjustment": 223,
+      "elo": 2176,
       "rank": 4
     },
     {
-      "name": "Barcelona",
-      "coefficient": 113.25,
-      "form_adjustment": 215,
-      "elo": 2168,
+      "name": "Arsenal",
+      "coefficient": 119.0,
+      "form_adjustment": 185,
+      "elo": 2161,
       "rank": 5
     },
     {
@@ -2883,22 +2883,22 @@
     {
       "name": "Liverpool",
       "coefficient": 130.0,
-      "form_adjustment": 91,
-      "elo": 2111,
+      "form_adjustment": 110,
+      "elo": 2130,
       "rank": 7
     },
     {
       "name": "Manchester City",
       "coefficient": 125.5,
-      "form_adjustment": 107,
-      "elo": 2109,
+      "form_adjustment": 125,
+      "elo": 2127,
       "rank": 8
     },
     {
       "name": "Atletico Madrid",
       "coefficient": 104.75,
-      "form_adjustment": 161,
-      "elo": 2080,
+      "form_adjustment": 140,
+      "elo": 2059,
       "rank": 9
     },
     {
@@ -2939,8 +2939,8 @@
     {
       "name": "Real Betis",
       "coefficient": 74.5,
-      "form_adjustment": 85,
-      "elo": 1883,
+      "form_adjustment": 88,
+      "elo": 1886,
       "rank": 15
     },
     {
@@ -2967,8 +2967,8 @@
     {
       "name": "Aston Villa",
       "coefficient": 83.0,
-      "form_adjustment": -23,
-      "elo": 1809,
+      "form_adjustment": 5,
+      "elo": 1837,
       "rank": 19
     },
     {
@@ -2995,8 +2995,8 @@
     {
       "name": "Villarreal",
       "coefficient": 59.0,
-      "form_adjustment": -13,
-      "elo": 1723,
+      "form_adjustment": -12,
+      "elo": 1724,
       "rank": 23
     },
     {
@@ -3023,8 +3023,8 @@
     {
       "name": "Manchester United",
       "coefficient": 76.5,
-      "form_adjustment": -136,
-      "elo": 1670,
+      "form_adjustment": -145,
+      "elo": 1661,
       "rank": 27
     },
     {

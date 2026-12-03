@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T12:53:30.438887Z",
+  "updated_at": "2026-12-03T17:02:52.014130Z",
   "top_scorers": [
     {
       "rank": 1,
@@ -238,23 +238,23 @@
       "note": "#3 in table (4W-0D-1L, 12 pts, GD +14) — outperforming baseline seed"
     },
     {
-      "name": "Real Betis",
-      "elo_change": "+31",
-      "current_elo": 1914,
-      "trend": "up",
-      "note": "#6 in table (4W-0D-1L, 12 pts, GD +4) — outperforming baseline seed"
-    },
-    {
       "name": "Galatasaray",
-      "elo_change": "+31",
-      "current_elo": 1717,
+      "elo_change": "+32",
+      "current_elo": 1718,
       "trend": "up",
       "note": "#14 in table (3W-0D-2L, 9 pts, GD +0) — outperforming baseline seed"
     },
     {
+      "name": "Real Betis",
+      "elo_change": "+31",
+      "current_elo": 1917,
+      "trend": "up",
+      "note": "#6 in table (4W-0D-1L, 12 pts, GD +4) — outperforming baseline seed"
+    },
+    {
       "name": "Fenerbahce",
-      "elo_change": "+27",
-      "current_elo": 1758,
+      "elo_change": "+28",
+      "current_elo": 1759,
       "trend": "up",
       "note": "#16 in table (2W-2D-1L, 8 pts, GD -4) — outperforming baseline seed"
     },
