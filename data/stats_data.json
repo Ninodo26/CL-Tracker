@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T11:32:31.144353Z",
+  "updated_at": "2026-12-05T19:56:12.422155Z",
   "top_scorers": [
     {
       "rank": 1,
@@ -232,8 +232,8 @@
   "power_movers": [
     {
       "name": "Como",
-      "elo_change": "+32",
-      "current_elo": 1721,
+      "elo_change": "+34",
+      "current_elo": 1706,
       "trend": "up",
       "note": "#3 in table (4W-0D-1L, 12 pts, GD +14) — outperforming baseline seed"
     },
@@ -246,22 +246,22 @@
     },
     {
       "name": "Real Betis",
-      "elo_change": "+31",
-      "current_elo": 1917,
+      "elo_change": "+30",
+      "current_elo": 1915,
       "trend": "up",
       "note": "#6 in table (4W-0D-1L, 12 pts, GD +4) — outperforming baseline seed"
     },
     {
       "name": "Fenerbahce",
-      "elo_change": "+28",
-      "current_elo": 1759,
+      "elo_change": "+27",
+      "current_elo": 1758,
       "trend": "up",
       "note": "#16 in table (2W-2D-1L, 8 pts, GD -4) — outperforming baseline seed"
     },
     {
       "name": "Slavia Praha",
-      "elo_change": "-37",
-      "current_elo": 1639,
+      "elo_change": "-36",
+      "current_elo": 1640,
       "trend": "down",
       "note": "#35 in table (0W-1D-4L, 1 pts, GD -5) — below pre-season projection"
     },
@@ -275,7 +275,7 @@
     {
       "name": "Porto",
       "elo_change": "-27",
-      "current_elo": 2003,
+      "current_elo": 2001,
       "trend": "down",
       "note": "#22 in table (2W-0D-3L, 6 pts, GD +0) — below pre-season projection"
     }
