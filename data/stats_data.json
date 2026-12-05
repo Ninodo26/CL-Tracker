@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T20:22:58.327640Z",
+  "updated_at": "2026-12-05T02:47:05.026550Z",
   "top_scorers": [
     {
       "rank": 1,
@@ -233,7 +233,7 @@
     {
       "name": "Como",
       "elo_change": "+32",
-      "current_elo": 1718,
+      "current_elo": 1721,
       "trend": "up",
       "note": "#3 in table (4W-0D-1L, 12 pts, GD +14) — outperforming baseline seed"
     },
@@ -275,7 +275,7 @@
     {
       "name": "Porto",
       "elo_change": "-27",
-      "current_elo": 2005,
+      "current_elo": 2003,
       "trend": "down",
       "note": "#22 in table (2W-0D-3L, 6 pts, GD +0) — below pre-season projection"
     }
