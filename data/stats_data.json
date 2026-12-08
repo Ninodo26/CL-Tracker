@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T12:45:06.340606Z",
+  "updated_at": "2026-12-08T04:00:31.552942Z",
   "top_scorers": [
     {
       "rank": 1,
@@ -246,7 +246,7 @@
     },
     {
       "name": "Real Betis",
-      "elo_change": "+28",
+      "elo_change": "+29",
       "current_elo": 1927,
       "trend": "up",
       "note": "#6 in table (4W-0D-1L, 12 pts, GD +4) — outperforming baseline seed"
@@ -275,7 +275,7 @@
     {
       "name": "Porto",
       "elo_change": "-26",
-      "current_elo": 1997,
+      "current_elo": 1996,
       "trend": "down",
       "note": "#22 in table (2W-0D-3L, 6 pts, GD +0) — below pre-season projection"
     }
