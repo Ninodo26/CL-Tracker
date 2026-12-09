@@ -1,11 +1,45 @@
 {
-  "generated_at": "2026-12-08T17:44:24.907964Z",
+  "generated_at": "2026-12-09T03:18:47.274153Z",
   "league_phase_matchdays": 8,
   "top_auto_r16": 8,
   "top_playoff_cutoff": 24,
   "all_teams_confirmed": true,
   "schedule_complete": true,
   "teams": [
+    {
+      "name": "Barcelona",
+      "crest": "https://crests.football-data.org/81.png",
+      "played": 6,
+      "won": 5,
+      "drawn": 0,
+      "lost": 1,
+      "gf": 20,
+      "ga": 8,
+      "clean_sheets": 1,
+      "points": 15,
+      "seed_elo": 2181,
+      "elo": 2187,
+      "elo_change": 6,
+      "form_adjustment": 228,
+      "remaining": 2,
+      "max_points": 21,
+      "min_points": 15,
+      "gd": 12,
+      "next_fixture": {
+        "opponent": "Sporting CP",
+        "venue": "away",
+        "date": "2027-01-20T20:00:00Z",
+        "played": false,
+        "score": null
+      },
+      "prob_top8": 0.999,
+      "prob_top24": 1.0,
+      "prob_final": 0.25,
+      "prob_champion": 0.135,
+      "status_top8": "alive",
+      "status_top24": "clinched",
+      "rank": 1
+    },
     {
       "name": "Real Madrid",
       "crest": "https://crests.football-data.org/86.png",
@@ -34,45 +68,45 @@
       },
       "prob_top8": 1.0,
       "prob_top24": 1.0,
-      "prob_final": 0.341,
-      "prob_champion": 0.214,
+      "prob_final": 0.346,
+      "prob_champion": 0.22,
       "status_top8": "alive",
       "status_top24": "clinched",
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "Paris Saint-Germain",
       "crest": "https://crests.football-data.org/524.png",
-      "played": 5,
+      "played": 6,
       "won": 4,
-      "drawn": 1,
+      "drawn": 2,
       "lost": 0,
-      "gf": 22,
-      "ga": 7,
+      "gf": 23,
+      "ga": 8,
       "clean_sheets": 1,
-      "points": 13,
+      "points": 14,
       "seed_elo": 2223,
-      "elo": 2235,
-      "elo_change": 12,
+      "elo": 2227,
+      "elo_change": 4,
       "form_adjustment": 195,
-      "remaining": 3,
-      "max_points": 22,
-      "min_points": 13,
+      "remaining": 2,
+      "max_points": 20,
+      "min_points": 14,
       "gd": 15,
       "next_fixture": {
-        "opponent": "Aston Villa",
+        "opponent": "Como",
         "venue": "away",
-        "date": "2026-12-08T20:00:00Z",
+        "date": "2027-01-20T20:00:00Z",
         "played": false,
         "score": null
       },
       "prob_top8": 0.999,
       "prob_top24": 1.0,
-      "prob_final": 0.324,
-      "prob_champion": 0.197,
+      "prob_final": 0.318,
+      "prob_champion": 0.19,
       "status_top8": "alive",
-      "status_top24": "alive",
-      "rank": 2
+      "status_top24": "clinched",
+      "rank": 3
     },
     {
       "name": "Como",
@@ -100,44 +134,10 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.058,
+      "prob_top8": 0.103,
       "prob_top24": 1.0,
-      "prob_final": 0.0,
+      "prob_final": 0.001,
       "prob_champion": 0.0,
-      "status_top8": "alive",
-      "status_top24": "alive",
-      "rank": 3
-    },
-    {
-      "name": "Barcelona",
-      "crest": "https://crests.football-data.org/81.png",
-      "played": 5,
-      "won": 4,
-      "drawn": 0,
-      "lost": 1,
-      "gf": 18,
-      "ga": 7,
-      "clean_sheets": 1,
-      "points": 12,
-      "seed_elo": 2181,
-      "elo": 2180,
-      "elo_change": -1,
-      "form_adjustment": 228,
-      "remaining": 3,
-      "max_points": 21,
-      "min_points": 12,
-      "gd": 11,
-      "next_fixture": {
-        "opponent": "Manchester City",
-        "venue": "home",
-        "date": "2026-12-08T20:00:00Z",
-        "played": false,
-        "score": null
-      },
-      "prob_top8": 0.967,
-      "prob_top24": 1.0,
-      "prob_final": 0.229,
-      "prob_champion": 0.118,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 4
@@ -168,10 +168,10 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.919,
+      "prob_top8": 0.959,
       "prob_top24": 1.0,
-      "prob_final": 0.14,
-      "prob_champion": 0.06,
+      "prob_final": 0.137,
+      "prob_champion": 0.057,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 5
@@ -202,10 +202,10 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.339,
+      "prob_top8": 0.551,
       "prob_top24": 1.0,
-      "prob_final": 0.018,
-      "prob_champion": 0.003,
+      "prob_final": 0.019,
+      "prob_champion": 0.004,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 6
@@ -236,81 +236,115 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.808,
+      "prob_top8": 0.873,
       "prob_top24": 1.0,
-      "prob_final": 0.202,
-      "prob_champion": 0.097,
+      "prob_final": 0.217,
+      "prob_champion": 0.106,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 7
     },
     {
-      "name": "Manchester City",
-      "crest": "https://crests.football-data.org/65.png",
-      "played": 5,
+      "name": "Sporting CP",
+      "crest": "https://crests.football-data.org/498.png",
+      "played": 6,
       "won": 3,
-      "drawn": 1,
+      "drawn": 2,
       "lost": 1,
-      "gf": 14,
-      "ga": 9,
-      "clean_sheets": 1,
-      "points": 10,
-      "seed_elo": 2127,
-      "elo": 2122,
-      "elo_change": -5,
-      "form_adjustment": 125,
-      "remaining": 3,
-      "max_points": 19,
-      "min_points": 10,
-      "gd": 5,
+      "gf": 10,
+      "ga": 6,
+      "clean_sheets": 3,
+      "points": 11,
+      "seed_elo": 1931,
+      "elo": 1922,
+      "elo_change": -9,
+      "form_adjustment": 95,
+      "remaining": 2,
+      "max_points": 17,
+      "min_points": 11,
+      "gd": 4,
       "next_fixture": {
         "opponent": "Barcelona",
-        "venue": "away",
-        "date": "2026-12-08T20:00:00Z",
+        "venue": "home",
+        "date": "2027-01-20T20:00:00Z",
         "played": false,
         "score": null
       },
-      "prob_top8": 0.715,
+      "prob_top8": 0.05,
       "prob_top24": 1.0,
-      "prob_final": 0.144,
-      "prob_champion": 0.059,
+      "prob_final": 0.015,
+      "prob_champion": 0.003,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 8
     },
     {
-      "name": "Sporting CP",
-      "crest": "https://crests.football-data.org/498.png",
-      "played": 5,
+      "name": "Aston Villa",
+      "crest": "https://crests.football-data.org/58.png",
+      "played": 6,
       "won": 3,
       "drawn": 1,
-      "lost": 1,
-      "gf": 10,
-      "ga": 6,
-      "clean_sheets": 2,
+      "lost": 2,
+      "gf": 13,
+      "ga": 8,
+      "clean_sheets": 1,
       "points": 10,
-      "seed_elo": 1931,
-      "elo": 1917,
-      "elo_change": -14,
-      "form_adjustment": 95,
-      "remaining": 3,
-      "max_points": 19,
+      "seed_elo": 1834,
+      "elo": 1847,
+      "elo_change": 13,
+      "form_adjustment": 2,
+      "remaining": 2,
+      "max_points": 16,
       "min_points": 10,
-      "gd": 4,
+      "gd": 5,
       "next_fixture": {
-        "opponent": "Roma",
-        "venue": "away",
-        "date": "2026-12-08T20:00:00Z",
+        "opponent": "Borussia Dortmund",
+        "venue": "home",
+        "date": "2027-01-19T20:00:00Z",
         "played": false,
         "score": null
       },
-      "prob_top8": 0.038,
-      "prob_top24": 0.991,
-      "prob_final": 0.012,
-      "prob_champion": 0.003,
+      "prob_top8": 0.112,
+      "prob_top24": 0.999,
+      "prob_final": 0.005,
+      "prob_champion": 0.001,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 9
+    },
+    {
+      "name": "Manchester City",
+      "crest": "https://crests.football-data.org/65.png",
+      "played": 6,
+      "won": 3,
+      "drawn": 1,
+      "lost": 2,
+      "gf": 15,
+      "ga": 11,
+      "clean_sheets": 1,
+      "points": 10,
+      "seed_elo": 2127,
+      "elo": 2115,
+      "elo_change": -12,
+      "form_adjustment": 125,
+      "remaining": 2,
+      "max_points": 16,
+      "min_points": 10,
+      "gd": 4,
+      "next_fixture": {
+        "opponent": "Lens",
+        "venue": "away",
+        "date": "2027-01-20T20:00:00Z",
+        "played": false,
+        "score": null
+      },
+      "prob_top8": 0.682,
+      "prob_top24": 1.0,
+      "prob_final": 0.139,
+      "prob_champion": 0.059,
+      "status_top8": "alive",
+      "status_top24": "alive",
+      "rank": 10
     },
     {
       "name": "Borussia Dortmund",
@@ -338,47 +372,47 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.555,
+      "prob_top8": 0.69,
       "prob_top24": 1.0,
-      "prob_final": 0.072,
-      "prob_champion": 0.024,
-      "status_top8": "alive",
-      "status_top24": "alive",
-      "rank": 10
-    },
-    {
-      "name": "Aston Villa",
-      "crest": "https://crests.football-data.org/58.png",
-      "played": 5,
-      "won": 3,
-      "drawn": 0,
-      "lost": 2,
-      "gf": 12,
-      "ga": 7,
-      "clean_sheets": 1,
-      "points": 9,
-      "seed_elo": 1834,
-      "elo": 1839,
-      "elo_change": 5,
-      "form_adjustment": 2,
-      "remaining": 3,
-      "max_points": 18,
-      "min_points": 9,
-      "gd": 5,
-      "next_fixture": {
-        "opponent": "Paris Saint-Germain",
-        "venue": "home",
-        "date": "2026-12-08T20:00:00Z",
-        "played": false,
-        "score": null
-      },
-      "prob_top8": 0.051,
-      "prob_top24": 0.966,
-      "prob_final": 0.003,
-      "prob_champion": 0.0,
+      "prob_final": 0.076,
+      "prob_champion": 0.025,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 11
+    },
+    {
+      "name": "Galatasaray",
+      "crest": "https://crests.football-data.org/610.png",
+      "played": 6,
+      "won": 3,
+      "drawn": 1,
+      "lost": 2,
+      "gf": 12,
+      "ga": 12,
+      "clean_sheets": 2,
+      "points": 10,
+      "seed_elo": 1686,
+      "elo": 1716,
+      "elo_change": 30,
+      "form_adjustment": 0,
+      "remaining": 2,
+      "max_points": 16,
+      "min_points": 10,
+      "gd": 0,
+      "next_fixture": {
+        "opponent": "Feyenoord",
+        "venue": "home",
+        "date": "2027-01-19T17:45:00Z",
+        "played": false,
+        "score": null
+      },
+      "prob_top8": 0.004,
+      "prob_top24": 0.967,
+      "prob_final": 0.001,
+      "prob_champion": 0.0,
+      "status_top8": "alive",
+      "status_top24": "alive",
+      "rank": 12
     },
     {
       "name": "Inter",
@@ -406,115 +440,149 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.383,
-      "prob_top24": 0.999,
-      "prob_final": 0.136,
-      "prob_champion": 0.059,
-      "status_top8": "alive",
-      "status_top24": "alive",
-      "rank": 12
-    },
-    {
-      "name": "Club Brugge",
-      "crest": "https://crests.football-data.org/851.png",
-      "played": 5,
-      "won": 3,
-      "drawn": 0,
-      "lost": 2,
-      "gf": 11,
-      "ga": 10,
-      "clean_sheets": 1,
-      "points": 9,
-      "seed_elo": 1801,
-      "elo": 1824,
-      "elo_change": 23,
-      "form_adjustment": 0,
-      "remaining": 3,
-      "max_points": 18,
-      "min_points": 9,
-      "gd": 1,
-      "next_fixture": {
-        "opponent": "Napoli",
-        "venue": "away",
-        "date": "2026-12-08T20:00:00Z",
-        "played": false,
-        "score": null
-      },
-      "prob_top8": 0.235,
-      "prob_top24": 0.986,
-      "prob_final": 0.004,
-      "prob_champion": 0.0,
+      "prob_top8": 0.518,
+      "prob_top24": 0.998,
+      "prob_final": 0.144,
+      "prob_champion": 0.062,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 13
     },
     {
-      "name": "Galatasaray",
-      "crest": "https://crests.football-data.org/610.png",
-      "played": 5,
+      "name": "Club Brugge",
+      "crest": "https://crests.football-data.org/851.png",
+      "played": 6,
       "won": 3,
       "drawn": 0,
-      "lost": 2,
-      "gf": 9,
-      "ga": 9,
-      "clean_sheets": 2,
+      "lost": 3,
+      "gf": 12,
+      "ga": 12,
+      "clean_sheets": 1,
       "points": 9,
-      "seed_elo": 1686,
-      "elo": 1718,
-      "elo_change": 32,
+      "seed_elo": 1801,
+      "elo": 1813,
+      "elo_change": 12,
       "form_adjustment": 0,
-      "remaining": 3,
-      "max_points": 18,
+      "remaining": 2,
+      "max_points": 15,
       "min_points": 9,
       "gd": 0,
       "next_fixture": {
-        "opponent": "AEK Athens",
+        "opponent": "VfB Stuttgart",
         "venue": "away",
-        "date": "2026-12-08T20:00:00Z",
+        "date": "2027-01-19T20:00:00Z",
         "played": false,
         "score": null
       },
-      "prob_top8": 0.009,
-      "prob_top24": 0.895,
-      "prob_final": 0.0,
-      "prob_champion": 0.0,
+      "prob_top8": 0.107,
+      "prob_top24": 0.965,
+      "prob_final": 0.004,
+      "prob_champion": 0.001,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 14
     },
     {
-      "name": "Bayern Munich",
-      "crest": "https://crests.football-data.org/5.png",
-      "played": 5,
-      "won": 2,
-      "drawn": 2,
-      "lost": 1,
+      "name": "Villarreal",
+      "crest": "https://crests.football-data.org/94.png",
+      "played": 6,
+      "won": 3,
+      "drawn": 0,
+      "lost": 3,
       "gf": 13,
-      "ga": 7,
-      "clean_sheets": 2,
-      "points": 8,
-      "seed_elo": 2222,
-      "elo": 2197,
-      "elo_change": -25,
-      "form_adjustment": 132,
-      "remaining": 3,
-      "max_points": 17,
-      "min_points": 8,
-      "gd": 6,
+      "ga": 16,
+      "clean_sheets": 1,
+      "points": 9,
+      "seed_elo": 1741,
+      "elo": 1758,
+      "elo_change": 17,
+      "form_adjustment": 5,
+      "remaining": 2,
+      "max_points": 15,
+      "min_points": 9,
+      "gd": -3,
       "next_fixture": {
-        "opponent": "Slavia Praha",
-        "venue": "home",
-        "date": "2026-12-08T20:00:00Z",
+        "opponent": "Fenerbahce",
+        "venue": "away",
+        "date": "2027-01-20T17:45:00Z",
         "played": false,
         "score": null
       },
-      "prob_top8": 0.762,
-      "prob_top24": 1.0,
-      "prob_final": 0.246,
-      "prob_champion": 0.131,
+      "prob_top8": 0.025,
+      "prob_top24": 0.875,
+      "prob_final": 0.001,
+      "prob_champion": 0.0,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 15
+    },
+    {
+      "name": "Bayern Munich",
+      "crest": "https://crests.football-data.org/5.png",
+      "played": 6,
+      "won": 2,
+      "drawn": 2,
+      "lost": 2,
+      "gf": 16,
+      "ga": 12,
+      "clean_sheets": 2,
+      "points": 8,
+      "seed_elo": 2222,
+      "elo": 2176,
+      "elo_change": -46,
+      "form_adjustment": 132,
+      "remaining": 2,
+      "max_points": 14,
+      "min_points": 8,
+      "gd": 4,
+      "next_fixture": {
+        "opponent": "Manchester United",
+        "venue": "away",
+        "date": "2027-01-20T20:00:00Z",
+        "played": false,
+        "score": null
+      },
+      "prob_top8": 0.066,
+      "prob_top24": 0.99,
+      "prob_final": 0.203,
+      "prob_champion": 0.105,
+      "status_top8": "alive",
+      "status_top24": "alive",
+      "rank": 16
+    },
+    {
+      "name": "Manchester United",
+      "crest": "https://crests.football-data.org/66.png",
+      "played": 6,
+      "won": 2,
+      "drawn": 2,
+      "lost": 2,
+      "gf": 11,
+      "ga": 11,
+      "clean_sheets": 1,
+      "points": 8,
+      "seed_elo": 1684,
+      "elo": 1705,
+      "elo_change": 21,
+      "form_adjustment": -122,
+      "remaining": 2,
+      "max_points": 14,
+      "min_points": 8,
+      "gd": 0,
+      "next_fixture": {
+        "opponent": "Bayern Munich",
+        "venue": "home",
+        "date": "2027-01-20T20:00:00Z",
+        "played": false,
+        "score": null
+      },
+      "prob_top8": 0.0,
+      "prob_top24": 0.341,
+      "prob_final": 0.0,
+      "prob_champion": 0.0,
+      "status_top8": "alive",
+      "status_top24": "alive",
+      "rank": 17
     },
     {
       "name": "Fenerbahce",
@@ -542,13 +610,13 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.014,
-      "prob_top24": 0.824,
+      "prob_top8": 0.022,
+      "prob_top24": 0.822,
       "prob_final": 0.001,
       "prob_champion": 0.0,
       "status_top8": "alive",
       "status_top24": "alive",
-      "rank": 16
+      "rank": 18
     },
     {
       "name": "VfB Stuttgart",
@@ -576,13 +644,13 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.001,
-      "prob_top24": 0.396,
+      "prob_top8": 0.002,
+      "prob_top24": 0.39,
       "prob_final": 0.0,
       "prob_champion": 0.0,
       "status_top8": "alive",
       "status_top24": "alive",
-      "rank": 17
+      "rank": 19
     },
     {
       "name": "Atletico Madrid",
@@ -610,47 +678,115 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.122,
-      "prob_top24": 0.973,
-      "prob_final": 0.043,
-      "prob_champion": 0.013,
+      "prob_top8": 0.174,
+      "prob_top24": 0.969,
+      "prob_final": 0.048,
+      "prob_champion": 0.015,
       "status_top8": "alive",
       "status_top24": "alive",
-      "rank": 18
+      "rank": 20
     },
     {
-      "name": "Manchester United",
-      "crest": "https://crests.football-data.org/66.png",
-      "played": 5,
+      "name": "Viking",
+      "crest": "https://crests.football-data.org/5720.png",
+      "played": 6,
       "won": 2,
       "drawn": 1,
-      "lost": 2,
-      "gf": 10,
-      "ga": 10,
-      "clean_sheets": 1,
+      "lost": 3,
+      "gf": 12,
+      "ga": 14,
+      "clean_sheets": 0,
       "points": 7,
-      "seed_elo": 1684,
-      "elo": 1704,
-      "elo_change": 20,
-      "form_adjustment": -122,
-      "remaining": 3,
-      "max_points": 16,
+      "seed_elo": 1533,
+      "elo": 1559,
+      "elo_change": 26,
+      "form_adjustment": 0,
+      "remaining": 2,
+      "max_points": 13,
       "min_points": 7,
-      "gd": 0,
+      "gd": -2,
       "next_fixture": {
-        "opponent": "RB Leipzig",
+        "opponent": "PSV Eindhoven",
         "venue": "home",
-        "date": "2026-12-08T20:00:00Z",
+        "date": "2027-01-20T20:00:00Z",
         "played": false,
         "score": null
       },
-      "prob_top8": 0.002,
-      "prob_top24": 0.498,
+      "prob_top8": 0.0,
+      "prob_top24": 0.176,
       "prob_final": 0.0,
       "prob_champion": 0.0,
       "status_top8": "alive",
       "status_top24": "alive",
-      "rank": 19
+      "rank": 21
+    },
+    {
+      "name": "Napoli",
+      "crest": "https://crests.football-data.org/113.png",
+      "played": 6,
+      "won": 2,
+      "drawn": 1,
+      "lost": 3,
+      "gf": 10,
+      "ga": 14,
+      "clean_sheets": 0,
+      "points": 7,
+      "seed_elo": 1745,
+      "elo": 1761,
+      "elo_change": 16,
+      "form_adjustment": -7,
+      "remaining": 2,
+      "max_points": 13,
+      "min_points": 7,
+      "gd": -4,
+      "next_fixture": {
+        "opponent": "Sabah FK",
+        "venue": "away",
+        "date": "2027-01-20T17:45:00Z",
+        "played": false,
+        "score": null
+      },
+      "prob_top8": 0.0,
+      "prob_top24": 0.885,
+      "prob_final": 0.001,
+      "prob_champion": 0.0,
+      "status_top8": "alive",
+      "status_top24": "alive",
+      "rank": 22
+    },
+    {
+      "name": "RB Leipzig",
+      "crest": "https://crests.football-data.org/721.png",
+      "played": 6,
+      "won": 2,
+      "drawn": 1,
+      "lost": 3,
+      "gf": 9,
+      "ga": 13,
+      "clean_sheets": 1,
+      "points": 7,
+      "seed_elo": 1819,
+      "elo": 1815,
+      "elo_change": -4,
+      "form_adjustment": 75,
+      "remaining": 2,
+      "max_points": 13,
+      "min_points": 7,
+      "gd": -4,
+      "next_fixture": {
+        "opponent": "Shakhtar Donetsk",
+        "venue": "home",
+        "date": "2027-01-20T20:00:00Z",
+        "played": false,
+        "score": null
+      },
+      "prob_top8": 0.0,
+      "prob_top24": 0.676,
+      "prob_final": 0.001,
+      "prob_champion": 0.0,
+      "status_top8": "alive",
+      "status_top24": "alive",
+      "rank": 23
     },
     {
       "name": "Bodo/Glimt",
@@ -678,13 +814,47 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.006,
-      "prob_top24": 0.652,
-      "prob_final": 0.001,
+      "prob_top8": 0.013,
+      "prob_top24": 0.657,
+      "prob_final": 0.0,
       "prob_champion": 0.0,
       "status_top8": "alive",
       "status_top24": "alive",
-      "rank": 20
+      "rank": 24
+    },
+    {
+      "name": "Roma",
+      "crest": "https://crests.football-data.org/100.png",
+      "played": 6,
+      "won": 1,
+      "drawn": 3,
+      "lost": 2,
+      "gf": 12,
+      "ga": 10,
+      "clean_sheets": 2,
+      "points": 6,
+      "seed_elo": 2026,
+      "elo": 2000,
+      "elo_change": -26,
+      "form_adjustment": 135,
+      "remaining": 2,
+      "max_points": 12,
+      "min_points": 6,
+      "gd": 2,
+      "next_fixture": {
+        "opponent": "AEK Athens",
+        "venue": "away",
+        "date": "2027-01-19T20:00:00Z",
+        "played": false,
+        "score": null
+      },
+      "prob_top8": 0.0,
+      "prob_top24": 0.887,
+      "prob_final": 0.029,
+      "prob_champion": 0.008,
+      "status_top8": "alive",
+      "status_top24": "alive",
+      "rank": 25
     },
     {
       "name": "LASK",
@@ -713,12 +883,12 @@
         "score": null
       },
       "prob_top8": 0.0,
-      "prob_top24": 0.162,
+      "prob_top24": 0.147,
       "prob_final": 0.0,
       "prob_champion": 0.0,
       "status_top8": "alive",
       "status_top24": "alive",
-      "rank": 21
+      "rank": 26
     },
     {
       "name": "Porto",
@@ -746,115 +916,13 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.013,
-      "prob_top24": 0.948,
-      "prob_final": 0.034,
+      "prob_top8": 0.05,
+      "prob_top24": 0.936,
+      "prob_final": 0.033,
       "prob_champion": 0.009,
       "status_top8": "alive",
       "status_top24": "alive",
-      "rank": 22
-    },
-    {
-      "name": "RB Leipzig",
-      "crest": "https://crests.football-data.org/721.png",
-      "played": 5,
-      "won": 2,
-      "drawn": 0,
-      "lost": 3,
-      "gf": 8,
-      "ga": 12,
-      "clean_sheets": 1,
-      "points": 6,
-      "seed_elo": 1819,
-      "elo": 1816,
-      "elo_change": -3,
-      "form_adjustment": 75,
-      "remaining": 3,
-      "max_points": 15,
-      "min_points": 6,
-      "gd": -4,
-      "next_fixture": {
-        "opponent": "Manchester United",
-        "venue": "away",
-        "date": "2026-12-08T20:00:00Z",
-        "played": false,
-        "score": null
-      },
-      "prob_top8": 0.001,
-      "prob_top24": 0.686,
-      "prob_final": 0.002,
-      "prob_champion": 0.0,
-      "status_top8": "alive",
-      "status_top24": "alive",
-      "rank": 23
-    },
-    {
-      "name": "Villarreal",
-      "crest": "https://crests.football-data.org/94.png",
-      "played": 5,
-      "won": 2,
-      "drawn": 0,
-      "lost": 3,
-      "gf": 9,
-      "ga": 14,
-      "clean_sheets": 1,
-      "points": 6,
-      "seed_elo": 1741,
-      "elo": 1755,
-      "elo_change": 14,
-      "form_adjustment": 5,
-      "remaining": 3,
-      "max_points": 15,
-      "min_points": 6,
-      "gd": -5,
-      "next_fixture": {
-        "opponent": "Sabah FK",
-        "venue": "home",
-        "date": "2026-12-08T17:45:00Z",
-        "played": false,
-        "score": null
-      },
-      "prob_top8": 0.002,
-      "prob_top24": 0.801,
-      "prob_final": 0.001,
-      "prob_champion": 0.0,
-      "status_top8": "alive",
-      "status_top24": "alive",
-      "rank": 24
-    },
-    {
-      "name": "Roma",
-      "crest": "https://crests.football-data.org/100.png",
-      "played": 5,
-      "won": 1,
-      "drawn": 2,
-      "lost": 2,
-      "gf": 12,
-      "ga": 10,
-      "clean_sheets": 1,
-      "points": 5,
-      "seed_elo": 2026,
-      "elo": 2004,
-      "elo_change": -22,
-      "form_adjustment": 135,
-      "remaining": 3,
-      "max_points": 14,
-      "min_points": 5,
-      "gd": 2,
-      "next_fixture": {
-        "opponent": "Sporting CP",
-        "venue": "home",
-        "date": "2026-12-08T20:00:00Z",
-        "played": false,
-        "score": null
-      },
-      "prob_top8": 0.003,
-      "prob_top24": 0.925,
-      "prob_final": 0.035,
-      "prob_champion": 0.009,
-      "status_top8": "alive",
-      "status_top24": "alive",
-      "rank": 25
+      "rank": 27
     },
     {
       "name": "Shakhtar Donetsk",
@@ -883,80 +951,46 @@
         "score": null
       },
       "prob_top8": 0.0,
-      "prob_top24": 0.09,
+      "prob_top24": 0.097,
       "prob_final": 0.0,
-      "prob_champion": 0.0,
-      "status_top8": "alive",
-      "status_top24": "alive",
-      "rank": 26
-    },
-    {
-      "name": "Viking",
-      "crest": "https://crests.football-data.org/5720.png",
-      "played": 5,
-      "won": 1,
-      "drawn": 1,
-      "lost": 3,
-      "gf": 9,
-      "ga": 12,
-      "clean_sheets": 0,
-      "points": 4,
-      "seed_elo": 1533,
-      "elo": 1541,
-      "elo_change": 8,
-      "form_adjustment": 0,
-      "remaining": 3,
-      "max_points": 13,
-      "min_points": 4,
-      "gd": -3,
-      "next_fixture": {
-        "opponent": "Feyenoord",
-        "venue": "home",
-        "date": "2026-12-08T17:45:00Z",
-        "played": false,
-        "score": null
-      },
-      "prob_top8": 0.0,
-      "prob_top24": 0.033,
-      "prob_final": 0.0,
-      "prob_champion": 0.0,
-      "status_top8": "alive",
-      "status_top24": "alive",
-      "rank": 27
-    },
-    {
-      "name": "Napoli",
-      "crest": "https://crests.football-data.org/113.png",
-      "played": 5,
-      "won": 1,
-      "drawn": 1,
-      "lost": 3,
-      "gf": 8,
-      "ga": 13,
-      "clean_sheets": 0,
-      "points": 4,
-      "seed_elo": 1745,
-      "elo": 1750,
-      "elo_change": 5,
-      "form_adjustment": -7,
-      "remaining": 3,
-      "max_points": 13,
-      "min_points": 4,
-      "gd": -5,
-      "next_fixture": {
-        "opponent": "Club Brugge",
-        "venue": "home",
-        "date": "2026-12-08T20:00:00Z",
-        "played": false,
-        "score": null
-      },
-      "prob_top8": 0.0,
-      "prob_top24": 0.617,
-      "prob_final": 0.001,
       "prob_champion": 0.0,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 28
+    },
+    {
+      "name": "Slavia Praha",
+      "crest": "https://crests.football-data.org/930.png",
+      "played": 6,
+      "won": 1,
+      "drawn": 1,
+      "lost": 4,
+      "gf": 10,
+      "ga": 13,
+      "clean_sheets": 0,
+      "points": 4,
+      "seed_elo": 1676,
+      "elo": 1661,
+      "elo_change": -15,
+      "form_adjustment": 0,
+      "remaining": 2,
+      "max_points": 10,
+      "min_points": 4,
+      "gd": -3,
+      "next_fixture": {
+        "opponent": "Porto",
+        "venue": "away",
+        "date": "2027-01-19T20:00:00Z",
+        "played": false,
+        "score": null
+      },
+      "prob_top8": 0.0,
+      "prob_top24": 0.011,
+      "prob_final": 0.0,
+      "prob_champion": 0.0,
+      "status_top8": "eliminated",
+      "status_top24": "alive",
+      "rank": 29
     },
     {
       "name": "Lille",
@@ -985,12 +1019,12 @@
         "score": null
       },
       "prob_top8": 0.0,
-      "prob_top24": 0.462,
+      "prob_top24": 0.454,
       "prob_final": 0.001,
       "prob_champion": 0.0,
       "status_top8": "alive",
       "status_top24": "alive",
-      "rank": 29
+      "rank": 30
     },
     {
       "name": "PSV Eindhoven",
@@ -1019,114 +1053,114 @@
         "score": null
       },
       "prob_top8": 0.0,
-      "prob_top24": 0.762,
-      "prob_final": 0.01,
+      "prob_top24": 0.735,
+      "prob_final": 0.009,
       "prob_champion": 0.002,
-      "status_top8": "alive",
-      "status_top24": "alive",
-      "rank": 30
-    },
-    {
-      "name": "AEK Athens",
-      "crest": "https://crests.football-data.org/1899.png",
-      "played": 5,
-      "won": 1,
-      "drawn": 0,
-      "lost": 4,
-      "gf": 5,
-      "ga": 12,
-      "clean_sheets": 1,
-      "points": 3,
-      "seed_elo": 1596,
-      "elo": 1592,
-      "elo_change": -4,
-      "form_adjustment": 0,
-      "remaining": 3,
-      "max_points": 12,
-      "min_points": 3,
-      "gd": -7,
-      "next_fixture": {
-        "opponent": "Galatasaray",
-        "venue": "home",
-        "date": "2026-12-08T20:00:00Z",
-        "played": false,
-        "score": null
-      },
-      "prob_top8": 0.0,
-      "prob_top24": 0.007,
-      "prob_final": 0.0,
-      "prob_champion": 0.0,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 31
     },
     {
-      "name": "Feyenoord",
-      "crest": "https://crests.football-data.org/675.png",
-      "played": 5,
+      "name": "AEK Athens",
+      "crest": "https://crests.football-data.org/1899.png",
+      "played": 6,
       "won": 1,
-      "drawn": 0,
+      "drawn": 1,
       "lost": 4,
-      "gf": 4,
-      "ga": 12,
-      "clean_sheets": 0,
-      "points": 3,
-      "seed_elo": 1847,
-      "elo": 1829,
-      "elo_change": -18,
-      "form_adjustment": 63,
-      "remaining": 3,
-      "max_points": 12,
-      "min_points": 3,
-      "gd": -8,
+      "gf": 8,
+      "ga": 15,
+      "clean_sheets": 1,
+      "points": 4,
+      "seed_elo": 1596,
+      "elo": 1593,
+      "elo_change": -3,
+      "form_adjustment": 0,
+      "remaining": 2,
+      "max_points": 10,
+      "min_points": 4,
+      "gd": -7,
       "next_fixture": {
-        "opponent": "Viking",
-        "venue": "away",
-        "date": "2026-12-08T17:45:00Z",
+        "opponent": "Roma",
+        "venue": "home",
+        "date": "2027-01-19T20:00:00Z",
         "played": false,
         "score": null
       },
       "prob_top8": 0.0,
-      "prob_top24": 0.322,
-      "prob_final": 0.001,
+      "prob_top24": 0.001,
+      "prob_final": 0.0,
       "prob_champion": 0.0,
-      "status_top8": "alive",
+      "status_top8": "eliminated",
       "status_top24": "alive",
       "rank": 32
     },
     {
-      "name": "Sabah FK",
-      "crest": "https://crests.football-data.org/10233.png",
-      "played": 5,
+      "name": "Feyenoord",
+      "crest": "https://crests.football-data.org/675.png",
+      "played": 6,
       "won": 1,
       "drawn": 0,
-      "lost": 4,
-      "gf": 5,
-      "ga": 14,
-      "clean_sheets": 1,
+      "lost": 5,
+      "gf": 6,
+      "ga": 15,
+      "clean_sheets": 0,
       "points": 3,
-      "seed_elo": 1524,
-      "elo": 1521,
-      "elo_change": -3,
-      "form_adjustment": 0,
-      "remaining": 3,
-      "max_points": 12,
+      "seed_elo": 1847,
+      "elo": 1812,
+      "elo_change": -35,
+      "form_adjustment": 63,
+      "remaining": 2,
+      "max_points": 9,
       "min_points": 3,
       "gd": -9,
       "next_fixture": {
-        "opponent": "Villarreal",
+        "opponent": "Galatasaray",
         "venue": "away",
-        "date": "2026-12-08T17:45:00Z",
+        "date": "2027-01-19T17:45:00Z",
         "played": false,
         "score": null
       },
       "prob_top8": 0.0,
-      "prob_top24": 0.004,
+      "prob_top24": 0.021,
       "prob_final": 0.0,
       "prob_champion": 0.0,
-      "status_top8": "alive",
+      "status_top8": "eliminated",
       "status_top24": "alive",
       "rank": 33
+    },
+    {
+      "name": "Sabah FK",
+      "crest": "https://crests.football-data.org/10233.png",
+      "played": 6,
+      "won": 1,
+      "drawn": 0,
+      "lost": 5,
+      "gf": 7,
+      "ga": 18,
+      "clean_sheets": 1,
+      "points": 3,
+      "seed_elo": 1524,
+      "elo": 1518,
+      "elo_change": -6,
+      "form_adjustment": 0,
+      "remaining": 2,
+      "max_points": 9,
+      "min_points": 3,
+      "gd": -11,
+      "next_fixture": {
+        "opponent": "Napoli",
+        "venue": "home",
+        "date": "2027-01-20T17:45:00Z",
+        "played": false,
+        "score": null
+      },
+      "prob_top8": 0.0,
+      "prob_top24": 0.0,
+      "prob_final": 0.0,
+      "prob_champion": 0.0,
+      "status_top8": "eliminated",
+      "status_top24": "alive",
+      "rank": 34
     },
     {
       "name": "Lens",
@@ -1156,40 +1190,6 @@
       },
       "prob_top8": 0.0,
       "prob_top24": 0.001,
-      "prob_final": 0.0,
-      "prob_champion": 0.0,
-      "status_top8": "alive",
-      "status_top24": "alive",
-      "rank": 34
-    },
-    {
-      "name": "Slavia Praha",
-      "crest": "https://crests.football-data.org/930.png",
-      "played": 5,
-      "won": 0,
-      "drawn": 1,
-      "lost": 4,
-      "gf": 5,
-      "ga": 10,
-      "clean_sheets": 0,
-      "points": 1,
-      "seed_elo": 1676,
-      "elo": 1639,
-      "elo_change": -37,
-      "form_adjustment": 0,
-      "remaining": 3,
-      "max_points": 10,
-      "min_points": 1,
-      "gd": -5,
-      "next_fixture": {
-        "opponent": "Bayern Munich",
-        "venue": "away",
-        "date": "2026-12-08T20:00:00Z",
-        "played": false,
-        "score": null
-      },
-      "prob_top8": 0.0,
-      "prob_top24": 0.0,
       "prob_final": 0.0,
       "prob_champion": 0.0,
       "status_top8": "alive",
@@ -2047,117 +2047,81 @@
       "date": "2026-12-08T17:45:00Z",
       "home": "Villarreal",
       "away": "Sabah FK",
-      "played": false,
-      "score": null,
-      "odds": {
-        "home": 0.781,
-        "draw": 0.14,
-        "away": 0.078
-      }
+      "played": true,
+      "score": "4-2",
+      "odds": null
     },
     {
       "matchday": "League Stage - 6",
       "date": "2026-12-08T17:45:00Z",
       "home": "Viking",
       "away": "Feyenoord",
-      "played": false,
-      "score": null,
-      "odds": {
-        "home": 0.124,
-        "draw": 0.196,
-        "away": 0.68
-      }
+      "played": true,
+      "score": "3-2",
+      "odds": null
     },
     {
       "matchday": "League Stage - 6",
       "date": "2026-12-08T20:00:00Z",
       "home": "Barcelona",
       "away": "Manchester City",
-      "played": false,
-      "score": null,
-      "odds": {
-        "home": 0.549,
-        "draw": 0.254,
-        "away": 0.196
-      }
+      "played": true,
+      "score": "2-1",
+      "odds": null
     },
     {
       "matchday": "League Stage - 6",
       "date": "2026-12-08T20:00:00Z",
       "home": "Aston Villa",
       "away": "Paris Saint-Germain",
-      "played": false,
-      "score": null,
-      "odds": {
-        "home": 0.069,
-        "draw": 0.127,
-        "away": 0.804
-      }
+      "played": true,
+      "score": "1-1",
+      "odds": null
     },
     {
       "matchday": "League Stage - 6",
       "date": "2026-12-08T20:00:00Z",
       "home": "Bayern Munich",
       "away": "Slavia Praha",
-      "played": false,
-      "score": null,
-      "odds": {
-        "home": 0.961,
-        "draw": 0.026,
-        "away": 0.013
-      }
+      "played": true,
+      "score": "3-5",
+      "odds": null
     },
     {
       "matchday": "League Stage - 6",
       "date": "2026-12-08T20:00:00Z",
       "home": "Napoli",
       "away": "Club Brugge",
-      "played": false,
-      "score": null,
-      "odds": {
-        "home": 0.345,
-        "draw": 0.3,
-        "away": 0.356
-      }
+      "played": true,
+      "score": "2-1",
+      "odds": null
     },
     {
       "matchday": "League Stage - 6",
       "date": "2026-12-08T20:00:00Z",
       "home": "Roma",
       "away": "Sporting CP",
-      "played": false,
-      "score": null,
-      "odds": {
-        "home": 0.594,
-        "draw": 0.236,
-        "away": 0.17
-      }
+      "played": true,
+      "score": "0-0",
+      "odds": null
     },
     {
       "matchday": "League Stage - 6",
       "date": "2026-12-08T20:00:00Z",
       "home": "Manchester United",
       "away": "RB Leipzig",
-      "played": false,
-      "score": null,
-      "odds": {
-        "home": 0.293,
-        "draw": 0.292,
-        "away": 0.414
-      }
+      "played": true,
+      "score": "1-1",
+      "odds": null
     },
     {
       "matchday": "League Stage - 6",
       "date": "2026-12-08T20:00:00Z",
       "home": "AEK Athens",
       "away": "Galatasaray",
-      "played": false,
-      "score": null,
-      "odds": {
-        "home": 0.276,
-        "draw": 0.288,
-        "away": 0.436
-      }
+      "played": true,
+      "score": "3-3",
+      "odds": null
     },
     {
       "matchday": "League Stage - 6",
@@ -2297,9 +2261,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.294,
-        "draw": 0.293,
-        "away": 0.413
+        "home": 0.314,
+        "draw": 0.296,
+        "away": 0.39
       }
     },
     {
@@ -2336,9 +2300,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.17,
-        "draw": 0.236,
-        "away": 0.594
+        "home": 0.18,
+        "draw": 0.243,
+        "away": 0.577
       }
     },
     {
@@ -2349,9 +2313,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.186,
-        "draw": 0.248,
-        "away": 0.565
+        "home": 0.194,
+        "draw": 0.253,
+        "away": 0.553
       }
     },
     {
@@ -2362,9 +2326,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.063,
-        "draw": 0.118,
-        "away": 0.819
+        "home": 0.066,
+        "draw": 0.121,
+        "away": 0.813
       }
     },
     {
@@ -2375,9 +2339,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.882,
-        "draw": 0.078,
-        "away": 0.04
+        "home": 0.869,
+        "draw": 0.087,
+        "away": 0.045
       }
     },
     {
@@ -2401,9 +2365,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.464,
-        "draw": 0.281,
-        "away": 0.254
+        "home": 0.459,
+        "draw": 0.283,
+        "away": 0.258
       }
     },
     {
@@ -2414,9 +2378,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.169,
-        "draw": 0.236,
-        "away": 0.596
+        "home": 0.157,
+        "draw": 0.226,
+        "away": 0.617
       }
     },
     {
@@ -2427,9 +2391,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.026,
-        "draw": 0.052,
-        "away": 0.922
+        "home": 0.027,
+        "draw": 0.054,
+        "away": 0.918
       }
     },
     {
@@ -2440,9 +2404,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.141,
-        "draw": 0.213,
-        "away": 0.646
+        "home": 0.139,
+        "draw": 0.211,
+        "away": 0.649
       }
     },
     {
@@ -2453,9 +2417,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.034,
-        "draw": 0.066,
-        "away": 0.9
+        "home": 0.035,
+        "draw": 0.069,
+        "away": 0.896
       }
     },
     {
@@ -2479,9 +2443,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.041,
-        "draw": 0.079,
-        "away": 0.88
+        "home": 0.046,
+        "draw": 0.089,
+        "away": 0.865
       }
     },
     {
@@ -2492,9 +2456,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.074,
-        "draw": 0.134,
-        "away": 0.792
+        "home": 0.081,
+        "draw": 0.144,
+        "away": 0.775
       }
     },
     {
@@ -2505,9 +2469,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.613,
-        "draw": 0.228,
-        "away": 0.159
+        "home": 0.611,
+        "draw": 0.229,
+        "away": 0.16
       }
     },
     {
@@ -2531,9 +2495,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.751,
-        "draw": 0.158,
-        "away": 0.091
+        "home": 0.737,
+        "draw": 0.166,
+        "away": 0.097
       }
     },
     {
@@ -2557,9 +2521,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.937,
-        "draw": 0.042,
-        "away": 0.021
+        "home": 0.94,
+        "draw": 0.04,
+        "away": 0.02
       }
     },
     {
@@ -2583,8 +2547,8 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.951,
-        "draw": 0.033,
+        "home": 0.949,
+        "draw": 0.034,
         "away": 0.017
       }
     },
@@ -2609,8 +2573,8 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.976,
-        "draw": 0.016,
+        "home": 0.977,
+        "draw": 0.015,
         "away": 0.008
       }
     },
@@ -2622,9 +2586,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.817,
-        "draw": 0.119,
-        "away": 0.064
+        "home": 0.797,
+        "draw": 0.131,
+        "away": 0.072
       }
     },
     {
@@ -2635,9 +2599,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.549,
-        "draw": 0.254,
-        "away": 0.197
+        "home": 0.531,
+        "draw": 0.261,
+        "away": 0.208
       }
     },
     {
@@ -2648,9 +2612,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.931,
+        "home": 0.93,
         "draw": 0.046,
-        "away": 0.023
+        "away": 0.024
       }
     },
     {
@@ -2661,9 +2625,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.195,
-        "draw": 0.253,
-        "away": 0.552
+        "home": 0.208,
+        "draw": 0.261,
+        "away": 0.531
       }
     },
     {
@@ -2674,9 +2638,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.726,
-        "draw": 0.172,
-        "away": 0.102
+        "home": 0.72,
+        "draw": 0.175,
+        "away": 0.105
       }
     },
     {
@@ -2700,9 +2664,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.538,
-        "draw": 0.258,
-        "away": 0.203
+        "home": 0.541,
+        "draw": 0.257,
+        "away": 0.202
       }
     },
     {
@@ -2726,9 +2690,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.479,
-        "draw": 0.277,
-        "away": 0.244
+        "home": 0.454,
+        "draw": 0.284,
+        "away": 0.262
       }
     },
     {
@@ -2739,9 +2703,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.755,
-        "draw": 0.156,
-        "away": 0.09
+        "home": 0.748,
+        "draw": 0.16,
+        "away": 0.093
       }
     }
   ],
@@ -2759,8 +2723,8 @@
       "label": "Champions Path \u2014 CP2",
       "a": "Slovan Bratislava",
       "b": "Mjallby AIF",
-      "prob_a": 0.844,
-      "prob_b": 0.156,
+      "prob_a": 0.845,
+      "prob_b": 0.155,
       "leg_note": "Slovan Bratislava 2-1 Mjallby AIF",
       "resolved": false
     },
@@ -2768,8 +2732,8 @@
       "label": "Champions Path \u2014 CP3",
       "a": "Kairat Almaty",
       "b": "Levski Sofia",
-      "prob_a": 0.291,
-      "prob_b": 0.709,
+      "prob_a": 0.294,
+      "prob_b": 0.706,
       "leg_note": "Levski Sofia 1-0 Kairat Almaty",
       "resolved": false
     },
@@ -2786,8 +2750,8 @@
       "label": "Champions Path \u2014 CP5",
       "a": "NK Celje",
       "b": "Ararat-Armenia",
-      "prob_a": 0.38,
-      "prob_b": 0.62,
+      "prob_a": 0.365,
+      "prob_b": 0.635,
       "leg_note": "Ararat-Armenia 2-1 NK Celje",
       "resolved": false
     },
@@ -2804,8 +2768,8 @@
       "label": "League Path \u2014 LP1",
       "a": "Olympiacos",
       "b": "NEC Nijmegen",
-      "prob_a": 0.757,
-      "prob_b": 0.243,
+      "prob_a": 0.76,
+      "prob_b": 0.24,
       "leg_note": "Olympiacos 0-0 NEC Nijmegen",
       "resolved": false
     },
@@ -2813,8 +2777,8 @@
       "label": "League Path \u2014 LP2",
       "a": "Bodo/Glimt",
       "b": "Union Saint-Gilloise",
-      "prob_a": 0.592,
-      "prob_b": 0.408,
+      "prob_a": 0.591,
+      "prob_b": 0.409,
       "leg_note": "Bodo/Glimt 3-3 Union Saint-Gilloise",
       "resolved": false
     },
@@ -2822,8 +2786,8 @@
       "label": "League Path \u2014 LP3",
       "a": "Fenerbahce",
       "b": "Sturm Graz",
-      "prob_a": 0.673,
-      "prob_b": 0.327,
+      "prob_a": 0.674,
+      "prob_b": 0.326,
       "leg_note": "Fenerbahce 0-0 Sturm Graz",
       "resolved": false
     },
