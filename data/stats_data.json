@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T03:18:55.929518Z",
+  "updated_at": "2026-12-09T20:01:37.603942Z",
   "top_scorers": [
     {
       "rank": 1,
@@ -8,9 +8,9 @@
       "crest": "https://crests.football-data.org/86.png",
       "goals": 6,
       "assists": 2,
-      "mins": 425,
+      "mins": 510,
       "xG": 5.5,
-      "per90": 1.27
+      "per90": 1.06
     },
     {
       "rank": 2,
@@ -19,9 +19,9 @@
       "crest": "https://crests.football-data.org/7397.png",
       "goals": 6,
       "assists": 1,
-      "mins": 425,
+      "mins": 510,
       "xG": 5.4,
-      "per90": 1.27
+      "per90": 1.06
     },
     {
       "rank": 3,
@@ -180,6 +180,16 @@
   "clean_sheets": [
     {
       "rank": 1,
+      "name": "Álvaro Valles",
+      "team": "Real Betis",
+      "crest": "https://crests.football-data.org/90.png",
+      "clean_sheets": 3,
+      "saves": 15,
+      "save_pct": "71.4%",
+      "ga": 6
+    },
+    {
+      "rank": 2,
       "name": "Rui Silva",
       "team": "Sporting CP",
       "crest": "https://crests.football-data.org/498.png",
@@ -189,7 +199,7 @@
       "ga": 6
     },
     {
-      "rank": 2,
+      "rank": 3,
       "name": "Josep Martínez",
       "team": "Inter",
       "crest": "https://crests.football-data.org/108.png",
@@ -199,7 +209,7 @@
       "ga": 6
     },
     {
-      "rank": 3,
+      "rank": 4,
       "name": "Nikita Haikin",
       "team": "Bodo/Glimt",
       "crest": "https://crests.football-data.org/5721.png",
@@ -209,7 +219,7 @@
       "ga": 9
     },
     {
-      "rank": 4,
+      "rank": 5,
       "name": "David Raya",
       "team": "Arsenal",
       "crest": "https://crests.football-data.org/57.png",
@@ -217,25 +227,15 @@
       "saves": 13,
       "save_pct": "76.5%",
       "ga": 4
-    },
-    {
-      "rank": 5,
-      "name": "Jan Oblak",
-      "team": "Atletico Madrid",
-      "crest": "https://crests.football-data.org/78.png",
-      "clean_sheets": 2,
-      "saves": 12,
-      "save_pct": "70.6%",
-      "ga": 5
     }
   ],
   "power_movers": [
     {
       "name": "Como",
-      "elo_change": "+33",
-      "current_elo": 1707,
+      "elo_change": "+40",
+      "current_elo": 1714,
       "trend": "up",
-      "note": "#4 in table (4W-0D-1L, 12 pts, GD +14) — outperforming baseline seed"
+      "note": "#4 in table (4W-1D-1L, 13 pts, GD +14) — outperforming baseline seed"
     },
     {
       "name": "Galatasaray",
@@ -245,18 +245,18 @@
       "note": "#12 in table (3W-1D-2L, 10 pts, GD +0) — outperforming baseline seed"
     },
     {
-      "name": "Real Betis",
-      "elo_change": "+29",
-      "current_elo": 1927,
-      "trend": "up",
-      "note": "#6 in table (4W-0D-1L, 12 pts, GD +4) — outperforming baseline seed"
-    },
-    {
       "name": "Fenerbahce",
       "elo_change": "+28",
       "current_elo": 1759,
       "trend": "up",
       "note": "#18 in table (2W-2D-1L, 8 pts, GD -4) — outperforming baseline seed"
+    },
+    {
+      "name": "Viking",
+      "elo_change": "+26",
+      "current_elo": 1559,
+      "trend": "up",
+      "note": "#22 in table (2W-1D-3L, 7 pts, GD -2) — outperforming baseline seed"
     },
     {
       "name": "Bayern Munich",
@@ -266,18 +266,18 @@
       "note": "#16 in table (2W-2D-2L, 8 pts, GD +4) — below pre-season projection"
     },
     {
+      "name": "Slovan Bratislava",
+      "elo_change": "-41",
+      "current_elo": 1603,
+      "trend": "down",
+      "note": "#36 in table (0W-0D-6L, 0 pts, GD -21) — below pre-season projection"
+    },
+    {
       "name": "Feyenoord",
       "elo_change": "-35",
       "current_elo": 1812,
       "trend": "down",
       "note": "#33 in table (1W-0D-5L, 3 pts, GD -9) — below pre-season projection"
-    },
-    {
-      "name": "Slovan Bratislava",
-      "elo_change": "-31",
-      "current_elo": 1613,
-      "trend": "down",
-      "note": "#36 in table (0W-0D-5L, 0 pts, GD -18) — below pre-season projection"
     }
   ]
 }

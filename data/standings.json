@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:18:47.274153Z",
+  "generated_at": "2026-12-09T20:01:28.622616Z",
   "league_phase_matchdays": 8,
   "top_auto_r16": 8,
   "top_playoff_cutoff": 24,
@@ -34,8 +34,8 @@
       },
       "prob_top8": 0.999,
       "prob_top24": 1.0,
-      "prob_final": 0.25,
-      "prob_champion": 0.135,
+      "prob_final": 0.252,
+      "prob_champion": 0.136,
       "status_top8": "alive",
       "status_top24": "clinched",
       "rank": 1
@@ -68,8 +68,8 @@
       },
       "prob_top8": 1.0,
       "prob_top24": 1.0,
-      "prob_final": 0.346,
-      "prob_champion": 0.22,
+      "prob_final": 0.352,
+      "prob_champion": 0.221,
       "status_top8": "alive",
       "status_top24": "clinched",
       "rank": 2
@@ -102,8 +102,8 @@
       },
       "prob_top8": 0.999,
       "prob_top24": 1.0,
-      "prob_final": 0.318,
-      "prob_champion": 0.19,
+      "prob_final": 0.319,
+      "prob_champion": 0.195,
       "status_top8": "alive",
       "status_top24": "clinched",
       "rank": 3
@@ -111,36 +111,70 @@
     {
       "name": "Como",
       "crest": "https://crests.football-data.org/7397.png",
-      "played": 5,
+      "played": 6,
       "won": 4,
-      "drawn": 0,
+      "drawn": 1,
       "lost": 1,
       "gf": 20,
       "ga": 6,
-      "clean_sheets": 1,
-      "points": 12,
+      "clean_sheets": 2,
+      "points": 13,
       "seed_elo": 1674,
-      "elo": 1707,
-      "elo_change": 33,
+      "elo": 1714,
+      "elo_change": 40,
       "form_adjustment": 94,
-      "remaining": 3,
-      "max_points": 21,
-      "min_points": 12,
+      "remaining": 2,
+      "max_points": 19,
+      "min_points": 13,
       "gd": 14,
       "next_fixture": {
-        "opponent": "Real Betis",
-        "venue": "away",
-        "date": "2026-12-09T17:45:00Z",
+        "opponent": "Paris Saint-Germain",
+        "venue": "home",
+        "date": "2027-01-20T20:00:00Z",
         "played": false,
         "score": null
       },
-      "prob_top8": 0.103,
+      "prob_top8": 0.089,
       "prob_top24": 1.0,
       "prob_final": 0.001,
       "prob_champion": 0.0,
       "status_top8": "alive",
-      "status_top24": "alive",
+      "status_top24": "clinched",
       "rank": 4
+    },
+    {
+      "name": "Real Betis",
+      "crest": "https://crests.football-data.org/90.png",
+      "played": 6,
+      "won": 4,
+      "drawn": 1,
+      "lost": 1,
+      "gf": 10,
+      "ga": 6,
+      "clean_sheets": 3,
+      "points": 13,
+      "seed_elo": 1898,
+      "elo": 1919,
+      "elo_change": 21,
+      "form_adjustment": 100,
+      "remaining": 2,
+      "max_points": 19,
+      "min_points": 13,
+      "gd": 4,
+      "next_fixture": {
+        "opponent": "Arsenal",
+        "venue": "home",
+        "date": "2027-01-20T20:00:00Z",
+        "played": false,
+        "score": null
+      },
+      "prob_top8": 0.212,
+      "prob_top24": 1.0,
+      "prob_final": 0.015,
+      "prob_champion": 0.003,
+      "status_top8": "alive",
+      "status_top24": "clinched",
+      "rank": 5
     },
     {
       "name": "Liverpool",
@@ -168,44 +202,10 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.959,
+      "prob_top8": 0.968,
       "prob_top24": 1.0,
-      "prob_final": 0.137,
-      "prob_champion": 0.057,
-      "status_top8": "alive",
-      "status_top24": "alive",
-      "rank": 5
-    },
-    {
-      "name": "Real Betis",
-      "crest": "https://crests.football-data.org/90.png",
-      "played": 5,
-      "won": 4,
-      "drawn": 0,
-      "lost": 1,
-      "gf": 10,
-      "ga": 6,
-      "clean_sheets": 2,
-      "points": 12,
-      "seed_elo": 1898,
-      "elo": 1927,
-      "elo_change": 29,
-      "form_adjustment": 100,
-      "remaining": 3,
-      "max_points": 21,
-      "min_points": 12,
-      "gd": 4,
-      "next_fixture": {
-        "opponent": "Como",
-        "venue": "home",
-        "date": "2026-12-09T17:45:00Z",
-        "played": false,
-        "score": null
-      },
-      "prob_top8": 0.551,
-      "prob_top24": 1.0,
-      "prob_final": 0.019,
-      "prob_champion": 0.004,
+      "prob_final": 0.139,
+      "prob_champion": 0.055,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 6
@@ -236,9 +236,9 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.873,
+      "prob_top8": 0.9,
       "prob_top24": 1.0,
-      "prob_final": 0.217,
+      "prob_final": 0.214,
       "prob_champion": 0.106,
       "status_top8": "alive",
       "status_top24": "alive",
@@ -270,9 +270,9 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.05,
+      "prob_top8": 0.058,
       "prob_top24": 1.0,
-      "prob_final": 0.015,
+      "prob_final": 0.013,
       "prob_champion": 0.003,
       "status_top8": "alive",
       "status_top24": "alive",
@@ -304,8 +304,8 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.112,
-      "prob_top24": 0.999,
+      "prob_top8": 0.133,
+      "prob_top24": 1.0,
       "prob_final": 0.005,
       "prob_champion": 0.001,
       "status_top8": "alive",
@@ -338,10 +338,10 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.682,
+      "prob_top8": 0.71,
       "prob_top24": 1.0,
-      "prob_final": 0.139,
-      "prob_champion": 0.059,
+      "prob_final": 0.141,
+      "prob_champion": 0.057,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 10
@@ -372,9 +372,9 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.69,
+      "prob_top8": 0.709,
       "prob_top24": 1.0,
-      "prob_final": 0.076,
+      "prob_final": 0.075,
       "prob_champion": 0.025,
       "status_top8": "alive",
       "status_top24": "alive",
@@ -406,9 +406,9 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.004,
-      "prob_top24": 0.967,
-      "prob_final": 0.001,
+      "prob_top8": 0.005,
+      "prob_top24": 0.96,
+      "prob_final": 0.0,
       "prob_champion": 0.0,
       "status_top8": "alive",
       "status_top24": "alive",
@@ -440,9 +440,9 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.518,
-      "prob_top24": 0.998,
-      "prob_final": 0.144,
+      "prob_top8": 0.56,
+      "prob_top24": 0.999,
+      "prob_final": 0.146,
       "prob_champion": 0.062,
       "status_top8": "alive",
       "status_top24": "alive",
@@ -474,9 +474,9 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.107,
-      "prob_top24": 0.965,
-      "prob_final": 0.004,
+      "prob_top8": 0.14,
+      "prob_top24": 0.961,
+      "prob_final": 0.003,
       "prob_champion": 0.001,
       "status_top8": "alive",
       "status_top24": "alive",
@@ -508,8 +508,8 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.025,
-      "prob_top24": 0.875,
+      "prob_top8": 0.047,
+      "prob_top24": 0.869,
       "prob_final": 0.001,
       "prob_champion": 0.0,
       "status_top8": "alive",
@@ -542,10 +542,10 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.066,
-      "prob_top24": 0.99,
-      "prob_final": 0.203,
-      "prob_champion": 0.105,
+      "prob_top8": 0.166,
+      "prob_top24": 0.991,
+      "prob_final": 0.201,
+      "prob_champion": 0.101,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 16
@@ -576,8 +576,8 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.0,
-      "prob_top24": 0.341,
+      "prob_top8": 0.001,
+      "prob_top24": 0.328,
       "prob_final": 0.0,
       "prob_champion": 0.0,
       "status_top8": "alive",
@@ -610,13 +610,47 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.022,
-      "prob_top24": 0.822,
+      "prob_top8": 0.031,
+      "prob_top24": 0.82,
       "prob_final": 0.001,
       "prob_champion": 0.0,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 18
+    },
+    {
+      "name": "Shakhtar Donetsk",
+      "crest": "https://crests.football-data.org/1887.png",
+      "played": 6,
+      "won": 2,
+      "drawn": 1,
+      "lost": 3,
+      "gf": 7,
+      "ga": 5,
+      "clean_sheets": 1,
+      "points": 7,
+      "seed_elo": 1725,
+      "elo": 1726,
+      "elo_change": 1,
+      "form_adjustment": 0,
+      "remaining": 2,
+      "max_points": 13,
+      "min_points": 7,
+      "gd": 2,
+      "next_fixture": {
+        "opponent": "RB Leipzig",
+        "venue": "away",
+        "date": "2027-01-20T20:00:00Z",
+        "played": false,
+        "score": null
+      },
+      "prob_top8": 0.0,
+      "prob_top24": 0.221,
+      "prob_final": 0.0,
+      "prob_champion": 0.0,
+      "status_top8": "alive",
+      "status_top24": "alive",
+      "rank": 19
     },
     {
       "name": "VfB Stuttgart",
@@ -644,13 +678,13 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.002,
-      "prob_top24": 0.39,
+      "prob_top8": 0.001,
+      "prob_top24": 0.385,
       "prob_final": 0.0,
       "prob_champion": 0.0,
       "status_top8": "alive",
       "status_top24": "alive",
-      "rank": 19
+      "rank": 20
     },
     {
       "name": "Atletico Madrid",
@@ -678,13 +712,13 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.174,
-      "prob_top24": 0.969,
-      "prob_final": 0.048,
+      "prob_top8": 0.196,
+      "prob_top24": 0.968,
+      "prob_final": 0.045,
       "prob_champion": 0.015,
       "status_top8": "alive",
       "status_top24": "alive",
-      "rank": 20
+      "rank": 21
     },
     {
       "name": "Viking",
@@ -713,12 +747,12 @@
         "score": null
       },
       "prob_top8": 0.0,
-      "prob_top24": 0.176,
+      "prob_top24": 0.168,
       "prob_final": 0.0,
       "prob_champion": 0.0,
       "status_top8": "alive",
       "status_top24": "alive",
-      "rank": 21
+      "rank": 22
     },
     {
       "name": "Napoli",
@@ -747,12 +781,12 @@
         "score": null
       },
       "prob_top8": 0.0,
-      "prob_top24": 0.885,
+      "prob_top24": 0.881,
       "prob_final": 0.001,
       "prob_champion": 0.0,
       "status_top8": "alive",
       "status_top24": "alive",
-      "rank": 22
+      "rank": 23
     },
     {
       "name": "RB Leipzig",
@@ -781,12 +815,12 @@
         "score": null
       },
       "prob_top8": 0.0,
-      "prob_top24": 0.676,
-      "prob_final": 0.001,
+      "prob_top24": 0.653,
+      "prob_final": 0.002,
       "prob_champion": 0.0,
       "status_top8": "alive",
       "status_top24": "alive",
-      "rank": 23
+      "rank": 24
     },
     {
       "name": "Bodo/Glimt",
@@ -814,13 +848,13 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.013,
-      "prob_top24": 0.657,
-      "prob_final": 0.0,
+      "prob_top8": 0.015,
+      "prob_top24": 0.64,
+      "prob_final": 0.001,
       "prob_champion": 0.0,
       "status_top8": "alive",
       "status_top24": "alive",
-      "rank": 24
+      "rank": 25
     },
     {
       "name": "Roma",
@@ -849,12 +883,12 @@
         "score": null
       },
       "prob_top8": 0.0,
-      "prob_top24": 0.887,
+      "prob_top24": 0.878,
       "prob_final": 0.029,
-      "prob_champion": 0.008,
+      "prob_champion": 0.009,
       "status_top8": "alive",
       "status_top24": "alive",
-      "rank": 25
+      "rank": 26
     },
     {
       "name": "LASK",
@@ -883,12 +917,12 @@
         "score": null
       },
       "prob_top8": 0.0,
-      "prob_top24": 0.147,
+      "prob_top24": 0.132,
       "prob_final": 0.0,
       "prob_champion": 0.0,
       "status_top8": "alive",
       "status_top24": "alive",
-      "rank": 26
+      "rank": 27
     },
     {
       "name": "Porto",
@@ -916,44 +950,10 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.05,
-      "prob_top24": 0.936,
+      "prob_top8": 0.061,
+      "prob_top24": 0.933,
       "prob_final": 0.033,
-      "prob_champion": 0.009,
-      "status_top8": "alive",
-      "status_top24": "alive",
-      "rank": 27
-    },
-    {
-      "name": "Shakhtar Donetsk",
-      "crest": "https://crests.football-data.org/1887.png",
-      "played": 5,
-      "won": 1,
-      "drawn": 1,
-      "lost": 3,
-      "gf": 4,
-      "ga": 5,
-      "clean_sheets": 0,
-      "points": 4,
-      "seed_elo": 1725,
-      "elo": 1716,
-      "elo_change": -9,
-      "form_adjustment": 0,
-      "remaining": 3,
-      "max_points": 13,
-      "min_points": 4,
-      "gd": -1,
-      "next_fixture": {
-        "opponent": "Slovan Bratislava",
-        "venue": "away",
-        "date": "2026-12-09T17:45:00Z",
-        "played": false,
-        "score": null
-      },
-      "prob_top8": 0.0,
-      "prob_top24": 0.097,
-      "prob_final": 0.0,
-      "prob_champion": 0.0,
+      "prob_champion": 0.008,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 28
@@ -1019,7 +1019,7 @@
         "score": null
       },
       "prob_top8": 0.0,
-      "prob_top24": 0.454,
+      "prob_top24": 0.449,
       "prob_final": 0.001,
       "prob_champion": 0.0,
       "status_top8": "alive",
@@ -1054,7 +1054,7 @@
       },
       "prob_top8": 0.0,
       "prob_top24": 0.735,
-      "prob_final": 0.009,
+      "prob_final": 0.01,
       "prob_champion": 0.002,
       "status_top8": "alive",
       "status_top24": "alive",
@@ -1121,7 +1121,7 @@
         "score": null
       },
       "prob_top8": 0.0,
-      "prob_top24": 0.021,
+      "prob_top24": 0.017,
       "prob_final": 0.0,
       "prob_champion": 0.0,
       "status_top8": "eliminated",
@@ -1199,26 +1199,26 @@
     {
       "name": "Slovan Bratislava",
       "crest": "https://crests.football-data.org/7509.png",
-      "played": 5,
+      "played": 6,
       "won": 0,
       "drawn": 0,
-      "lost": 5,
+      "lost": 6,
       "gf": 1,
-      "ga": 19,
+      "ga": 22,
       "clean_sheets": 0,
       "points": 0,
       "seed_elo": 1644,
-      "elo": 1613,
-      "elo_change": -31,
+      "elo": 1603,
+      "elo_change": -41,
       "form_adjustment": 0,
-      "remaining": 3,
-      "max_points": 9,
+      "remaining": 2,
+      "max_points": 6,
       "min_points": 0,
-      "gd": -18,
+      "gd": -21,
       "next_fixture": {
-        "opponent": "Shakhtar Donetsk",
-        "venue": "home",
-        "date": "2026-12-09T17:45:00Z",
+        "opponent": "Lille",
+        "venue": "away",
+        "date": "2027-01-19T20:00:00Z",
         "played": false,
         "score": null
       },
@@ -1227,7 +1227,7 @@
       "prob_final": 0.0,
       "prob_champion": 0.0,
       "status_top8": "eliminated",
-      "status_top24": "alive",
+      "status_top24": "eliminated",
       "rank": 36
     }
   ],
@@ -2128,26 +2128,18 @@
       "date": "2026-12-09T17:45:00Z",
       "home": "Real Betis",
       "away": "Como",
-      "played": false,
-      "score": null,
-      "odds": {
-        "home": 0.767,
-        "draw": 0.148,
-        "away": 0.084
-      }
+      "played": true,
+      "score": "0-0",
+      "odds": null
     },
     {
       "matchday": "League Stage - 6",
       "date": "2026-12-09T17:45:00Z",
       "home": "Slovan Bratislava",
       "away": "Shakhtar Donetsk",
-      "played": false,
-      "score": null,
-      "odds": {
-        "home": 0.305,
-        "draw": 0.295,
-        "away": 0.401
-      }
+      "played": true,
+      "score": "0-3",
+      "odds": null
     },
     {
       "matchday": "League Stage - 6",
@@ -2352,9 +2344,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.754,
-        "draw": 0.156,
-        "away": 0.09
+        "home": 0.765,
+        "draw": 0.15,
+        "away": 0.085
       }
     },
     {
@@ -2417,9 +2409,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.035,
-        "draw": 0.069,
-        "away": 0.896
+        "home": 0.037,
+        "draw": 0.072,
+        "away": 0.892
       }
     },
     {
@@ -2430,9 +2422,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.159,
-        "draw": 0.228,
-        "away": 0.613
+        "home": 0.153,
+        "draw": 0.223,
+        "away": 0.624
       }
     },
     {
@@ -2469,9 +2461,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.611,
-        "draw": 0.229,
-        "away": 0.16
+        "home": 0.596,
+        "draw": 0.236,
+        "away": 0.169
       }
     },
     {
@@ -2482,9 +2474,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.034,
-        "draw": 0.066,
-        "away": 0.9
+        "home": 0.036,
+        "draw": 0.07,
+        "away": 0.895
       }
     },
     {
@@ -2508,9 +2500,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.037,
-        "draw": 0.072,
-        "away": 0.891
+        "home": 0.035,
+        "draw": 0.069,
+        "away": 0.896
       }
     },
     {
@@ -2521,9 +2513,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.94,
-        "draw": 0.04,
-        "away": 0.02
+        "home": 0.937,
+        "draw": 0.042,
+        "away": 0.021
       }
     },
     {
@@ -2586,9 +2578,9 @@
       "played": false,
       "score": null,
       "odds": {
-        "home": 0.797,
-        "draw": 0.131,
-        "away": 0.072
+        "home": 0.804,
+        "draw": 0.127,
+        "away": 0.069
       }
     },
     {
@@ -2723,8 +2715,8 @@
       "label": "Champions Path \u2014 CP2",
       "a": "Slovan Bratislava",
       "b": "Mjallby AIF",
-      "prob_a": 0.845,
-      "prob_b": 0.155,
+      "prob_a": 0.835,
+      "prob_b": 0.165,
       "leg_note": "Slovan Bratislava 2-1 Mjallby AIF",
       "resolved": false
     },
@@ -2732,8 +2724,8 @@
       "label": "Champions Path \u2014 CP3",
       "a": "Kairat Almaty",
       "b": "Levski Sofia",
-      "prob_a": 0.294,
-      "prob_b": 0.706,
+      "prob_a": 0.298,
+      "prob_b": 0.702,
       "leg_note": "Levski Sofia 1-0 Kairat Almaty",
       "resolved": false
     },
@@ -2750,8 +2742,8 @@
       "label": "Champions Path \u2014 CP5",
       "a": "NK Celje",
       "b": "Ararat-Armenia",
-      "prob_a": 0.365,
-      "prob_b": 0.635,
+      "prob_a": 0.364,
+      "prob_b": 0.636,
       "leg_note": "Ararat-Armenia 2-1 NK Celje",
       "resolved": false
     },
@@ -2768,8 +2760,8 @@
       "label": "League Path \u2014 LP1",
       "a": "Olympiacos",
       "b": "NEC Nijmegen",
-      "prob_a": 0.76,
-      "prob_b": 0.24,
+      "prob_a": 0.763,
+      "prob_b": 0.237,
       "leg_note": "Olympiacos 0-0 NEC Nijmegen",
       "resolved": false
     },
@@ -2777,8 +2769,8 @@
       "label": "League Path \u2014 LP2",
       "a": "Bodo/Glimt",
       "b": "Union Saint-Gilloise",
-      "prob_a": 0.591,
-      "prob_b": 0.409,
+      "prob_a": 0.582,
+      "prob_b": 0.418,
       "leg_note": "Bodo/Glimt 3-3 Union Saint-Gilloise",
       "resolved": false
     },
@@ -2786,8 +2778,8 @@
       "label": "League Path \u2014 LP3",
       "a": "Fenerbahce",
       "b": "Sturm Graz",
-      "prob_a": 0.674,
-      "prob_b": 0.326,
+      "prob_a": 0.669,
+      "prob_b": 0.331,
       "leg_note": "Fenerbahce 0-0 Sturm Graz",
       "resolved": false
     },
