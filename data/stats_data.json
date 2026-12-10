@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-09T20:01:37.603942Z",
+  "updated_at": "2026-12-10T09:13:57.408167Z",
   "top_scorers": [
     {
       "rank": 1,
       "name": "Kylian Mbappé",
       "team": "Real Madrid",
       "crest": "https://crests.football-data.org/86.png",
-      "goals": 6,
+      "goals": 8,
       "assists": 2,
       "mins": 510,
-      "xG": 5.5,
-      "per90": 1.06
+      "xG": 7.3,
+      "per90": 1.41
     },
     {
       "rank": 2,
@@ -80,6 +80,17 @@
     },
     {
       "rank": 8,
+      "name": "Sehrou Guirassy",
+      "team": "Borussia Dortmund",
+      "crest": "https://crests.football-data.org/4.png",
+      "goals": 5,
+      "assists": 0,
+      "mins": 510,
+      "xG": 4.4,
+      "per90": 0.88
+    },
+    {
+      "rank": 9,
       "name": "Harry Kane",
       "team": "Bayern Munich",
       "crest": "https://crests.football-data.org/5.png",
@@ -90,7 +101,7 @@
       "per90": 1.06
     },
     {
-      "rank": 9,
+      "rank": 10,
       "name": "Ousmane Dembélé",
       "team": "Paris Saint-Germain",
       "crest": "https://crests.football-data.org/524.png",
@@ -99,17 +110,6 @@
       "mins": 425,
       "xG": 3.9,
       "per90": 0.85
-    },
-    {
-      "rank": 10,
-      "name": "Aleksey Batrakov",
-      "team": "Galatasaray",
-      "crest": "https://crests.football-data.org/610.png",
-      "goals": 4,
-      "assists": 2,
-      "mins": 510,
-      "xG": 3.8,
-      "per90": 0.71
     }
   ],
   "top_assists": [
@@ -142,15 +142,24 @@
     },
     {
       "rank": 4,
+      "name": "Florian Thauvin",
+      "team": "Lens",
+      "crest": "https://crests.football-data.org/546.png",
+      "assists": 3,
+      "chances_created": 12,
+      "key_passes": 11
+    },
+    {
+      "rank": 5,
       "name": "Kylian Mbappé",
       "team": "Real Madrid",
       "crest": "https://crests.football-data.org/86.png",
       "assists": 2,
-      "chances_created": 12,
+      "chances_created": 14,
       "key_passes": 8
     },
     {
-      "rank": 5,
+      "rank": 6,
       "name": "Donyell Malen",
       "team": "Roma",
       "crest": "https://crests.football-data.org/100.png",
@@ -159,22 +168,13 @@
       "key_passes": 8
     },
     {
-      "rank": 6,
+      "rank": 7,
       "name": "Aleksey Batrakov",
       "team": "Galatasaray",
       "crest": "https://crests.football-data.org/610.png",
       "assists": 2,
       "chances_created": 10,
       "key_passes": 8
-    },
-    {
-      "rank": 7,
-      "name": "Anastasios Douvikas",
-      "team": "Como",
-      "crest": "https://crests.football-data.org/7397.png",
-      "assists": 1,
-      "chances_created": 9,
-      "key_passes": 5
     }
   ],
   "clean_sheets": [
@@ -204,9 +204,9 @@
       "team": "Inter",
       "crest": "https://crests.football-data.org/108.png",
       "clean_sheets": 3,
-      "saves": 12,
-      "save_pct": "66.7%",
-      "ga": 6
+      "saves": 13,
+      "save_pct": "61.9%",
+      "ga": 8
     },
     {
       "rank": 4,
@@ -215,18 +215,18 @@
       "crest": "https://crests.football-data.org/5721.png",
       "clean_sheets": 3,
       "saves": 12,
-      "save_pct": "57.1%",
-      "ga": 9
+      "save_pct": "48.0%",
+      "ga": 13
     },
     {
       "rank": 5,
-      "name": "David Raya",
-      "team": "Arsenal",
-      "crest": "https://crests.football-data.org/57.png",
+      "name": "Emil Audero",
+      "team": "Como",
+      "crest": "https://crests.football-data.org/7397.png",
       "clean_sheets": 2,
-      "saves": 13,
-      "save_pct": "76.5%",
-      "ga": 4
+      "saves": 14,
+      "save_pct": "70.0%",
+      "ga": 6
     }
   ],
   "power_movers": [
@@ -245,25 +245,25 @@
       "note": "#12 in table (3W-1D-2L, 10 pts, GD +0) — outperforming baseline seed"
     },
     {
-      "name": "Fenerbahce",
+      "name": "Real Madrid",
       "elo_change": "+28",
-      "current_elo": 1759,
+      "current_elo": 2254,
       "trend": "up",
-      "note": "#18 in table (2W-2D-1L, 8 pts, GD -4) — outperforming baseline seed"
+      "note": "#1 in table (6W-0D-0L, 18 pts, GD +12) — outperforming baseline seed"
     },
     {
       "name": "Viking",
       "elo_change": "+26",
       "current_elo": 1559,
       "trend": "up",
-      "note": "#22 in table (2W-1D-3L, 7 pts, GD -2) — outperforming baseline seed"
+      "note": "#24 in table (2W-1D-3L, 7 pts, GD -2) — outperforming baseline seed"
     },
     {
       "name": "Bayern Munich",
       "elo_change": "-46",
       "current_elo": 2176,
       "trend": "down",
-      "note": "#16 in table (2W-2D-2L, 8 pts, GD +4) — below pre-season projection"
+      "note": "#18 in table (2W-2D-2L, 8 pts, GD +4) — below pre-season projection"
     },
     {
       "name": "Slovan Bratislava",
@@ -277,7 +277,7 @@
       "elo_change": "-35",
       "current_elo": 1812,
       "trend": "down",
-      "note": "#33 in table (1W-0D-5L, 3 pts, GD -9) — below pre-season projection"
+      "note": "#34 in table (1W-0D-5L, 3 pts, GD -9) — below pre-season projection"
     }
   ]
 }
