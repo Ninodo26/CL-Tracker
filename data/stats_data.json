@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T05:23:15.216824Z",
+  "updated_at": "2026-12-11T22:56:29.646631Z",
   "top_scorers": [
     {
       "rank": 1,
@@ -233,7 +233,7 @@
     {
       "name": "Como",
       "elo_change": "+40",
-      "current_elo": 1714,
+      "current_elo": 1713,
       "trend": "up",
       "note": "#4 in table (4W-1D-1L, 13 pts, GD +14) — outperforming baseline seed"
     },
@@ -247,7 +247,7 @@
     {
       "name": "Real Madrid",
       "elo_change": "+28",
-      "current_elo": 2254,
+      "current_elo": 2255,
       "trend": "up",
       "note": "#1 in table (6W-0D-0L, 18 pts, GD +12) — outperforming baseline seed"
     },
@@ -261,7 +261,7 @@
     {
       "name": "Bayern Munich",
       "elo_change": "-46",
-      "current_elo": 2176,
+      "current_elo": 2178,
       "trend": "down",
       "note": "#18 in table (2W-2D-2L, 8 pts, GD +4) — below pre-season projection"
     },
