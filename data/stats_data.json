@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T13:50:12.045742Z",
+  "updated_at": "2026-12-13T05:50:37.915692Z",
   "top_scorers": [
     {
       "rank": 1,
@@ -232,15 +232,15 @@
   "power_movers": [
     {
       "name": "Como",
-      "elo_change": "+40",
-      "current_elo": 1713,
+      "elo_change": "+39",
+      "current_elo": 1721,
       "trend": "up",
       "note": "#4 in table (4W-1D-1L, 13 pts, GD +14) — outperforming baseline seed"
     },
     {
       "name": "Galatasaray",
-      "elo_change": "+30",
-      "current_elo": 1716,
+      "elo_change": "+31",
+      "current_elo": 1717,
       "trend": "up",
       "note": "#12 in table (3W-1D-2L, 10 pts, GD +0) — outperforming baseline seed"
     },
@@ -261,7 +261,7 @@
     {
       "name": "Bayern Munich",
       "elo_change": "-46",
-      "current_elo": 2178,
+      "current_elo": 2179,
       "trend": "down",
       "note": "#18 in table (2W-2D-2L, 8 pts, GD +4) — below pre-season projection"
     },
