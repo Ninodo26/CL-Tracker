@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T04:48:18.379656Z",
+  "generated_at": "2026-12-17T12:27:54.326110Z",
   "league_phase_matchdays": 8,
   "top_auto_r16": 8,
   "top_playoff_cutoff": 24,
@@ -34,8 +34,8 @@
       },
       "prob_top8": 1.0,
       "prob_top24": 1.0,
-      "prob_final": 0.382,
-      "prob_champion": 0.243,
+      "prob_final": 0.384,
+      "prob_champion": 0.253,
       "status_top8": "clinched",
       "status_top24": "clinched",
       "rank": 1
@@ -68,8 +68,8 @@
       },
       "prob_top8": 1.0,
       "prob_top24": 1.0,
-      "prob_final": 0.248,
-      "prob_champion": 0.129,
+      "prob_final": 0.25,
+      "prob_champion": 0.131,
       "status_top8": "alive",
       "status_top24": "clinched",
       "rank": 2
@@ -102,8 +102,8 @@
       },
       "prob_top8": 1.0,
       "prob_top24": 1.0,
-      "prob_final": 0.365,
-      "prob_champion": 0.23,
+      "prob_final": 0.355,
+      "prob_champion": 0.225,
       "status_top8": "alive",
       "status_top24": "clinched",
       "rank": 3
@@ -134,7 +134,7 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.08,
+      "prob_top8": 0.077,
       "prob_top24": 1.0,
       "prob_final": 0.001,
       "prob_champion": 0.0,
@@ -168,9 +168,9 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.225,
+      "prob_top8": 0.227,
       "prob_top24": 1.0,
-      "prob_final": 0.013,
+      "prob_final": 0.014,
       "prob_champion": 0.003,
       "status_top8": "alive",
       "status_top24": "clinched",
@@ -205,7 +205,7 @@
       "prob_top8": 0.977,
       "prob_top24": 1.0,
       "prob_final": 0.104,
-      "prob_champion": 0.04,
+      "prob_champion": 0.035,
       "status_top8": "alive",
       "status_top24": "clinched",
       "rank": 6
@@ -236,10 +236,10 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.92,
+      "prob_top8": 0.917,
       "prob_top24": 1.0,
-      "prob_final": 0.109,
-      "prob_champion": 0.041,
+      "prob_final": 0.11,
+      "prob_champion": 0.037,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 7
@@ -273,7 +273,7 @@
       "prob_top8": 0.067,
       "prob_top24": 1.0,
       "prob_final": 0.015,
-      "prob_champion": 0.004,
+      "prob_champion": 0.003,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 8
@@ -304,10 +304,10 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.804,
+      "prob_top8": 0.803,
       "prob_top24": 1.0,
-      "prob_final": 0.207,
-      "prob_champion": 0.102,
+      "prob_final": 0.2,
+      "prob_champion": 0.099,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 9
@@ -338,9 +338,9 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.121,
+      "prob_top8": 0.118,
       "prob_top24": 1.0,
-      "prob_final": 0.007,
+      "prob_final": 0.008,
       "prob_champion": 0.001,
       "status_top8": "alive",
       "status_top24": "alive",
@@ -372,10 +372,10 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.664,
+      "prob_top8": 0.665,
       "prob_top24": 1.0,
-      "prob_final": 0.123,
-      "prob_champion": 0.048,
+      "prob_final": 0.124,
+      "prob_champion": 0.049,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 11
@@ -407,8 +407,8 @@
         "score": null
       },
       "prob_top8": 0.005,
-      "prob_top24": 0.987,
-      "prob_final": 0.0,
+      "prob_top24": 0.988,
+      "prob_final": 0.001,
       "prob_champion": 0.0,
       "status_top8": "alive",
       "status_top24": "alive",
@@ -440,9 +440,9 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.403,
+      "prob_top8": 0.408,
       "prob_top24": 0.997,
-      "prob_final": 0.118,
+      "prob_final": 0.123,
       "prob_champion": 0.047,
       "status_top8": "alive",
       "status_top24": "alive",
@@ -474,10 +474,10 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.447,
+      "prob_top8": 0.445,
       "prob_top24": 0.998,
-      "prob_final": 0.053,
-      "prob_champion": 0.015,
+      "prob_final": 0.056,
+      "prob_champion": 0.017,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 14
@@ -509,8 +509,8 @@
         "score": null
       },
       "prob_top8": 0.135,
-      "prob_top24": 0.964,
-      "prob_final": 0.003,
+      "prob_top24": 0.967,
+      "prob_final": 0.004,
       "prob_champion": 0.001,
       "status_top8": "alive",
       "status_top24": "alive",
@@ -543,7 +543,7 @@
         "score": null
       },
       "prob_top8": 0.033,
-      "prob_top24": 0.916,
+      "prob_top24": 0.914,
       "prob_final": 0.001,
       "prob_champion": 0.0,
       "status_top8": "alive",
@@ -576,9 +576,9 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.005,
-      "prob_top24": 0.784,
-      "prob_final": 0.0,
+      "prob_top8": 0.007,
+      "prob_top24": 0.79,
+      "prob_final": 0.001,
       "prob_champion": 0.0,
       "status_top8": "alive",
       "status_top24": "alive",
@@ -610,10 +610,10 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.103,
+      "prob_top8": 0.104,
       "prob_top24": 0.992,
-      "prob_final": 0.164,
-      "prob_champion": 0.077,
+      "prob_final": 0.168,
+      "prob_champion": 0.079,
       "status_top8": "alive",
       "status_top24": "alive",
       "rank": 18
@@ -644,9 +644,9 @@
         "played": false,
         "score": null
       },
-      "prob_top8": 0.012,
+      "prob_top8": 0.011,
       "prob_top24": 0.972,
-      "prob_final": 0.04,
+      "prob_final": 0.042,
       "prob_champion": 0.011,
       "status_top8": "alive",
       "status_top24": "alive",
@@ -679,7 +679,7 @@
         "score": null
       },
       "prob_top8": 0.001,
-      "prob_top24": 0.367,
+      "prob_top24": 0.365,
       "prob_final": 0.0,
       "prob_champion": 0.0,
       "status_top8": "alive",
@@ -713,7 +713,7 @@
         "score": null
       },
       "prob_top8": 0.0,
-      "prob_top24": 0.245,
+      "prob_top24": 0.255,
       "prob_final": 0.0,
       "prob_champion": 0.0,
       "status_top8": "alive",
@@ -747,7 +747,7 @@
         "score": null
       },
       "prob_top8": 0.0,
-      "prob_top24": 0.07,
+      "prob_top24": 0.073,
       "prob_final": 0.0,
       "prob_champion": 0.0,
       "status_top8": "alive",
@@ -781,7 +781,7 @@
         "score": null
       },
       "prob_top8": 0.0,
-      "prob_top24": 0.257,
+      "prob_top24": 0.251,
       "prob_final": 0.0,
       "prob_champion": 0.0,
       "status_top8": "alive",
@@ -815,7 +815,7 @@
         "score": null
       },
       "prob_top8": 0.0,
-      "prob_top24": 0.18,
+      "prob_top24": 0.182,
       "prob_final": 0.0,
       "prob_champion": 0.0,
       "status_top8": "alive",
@@ -849,7 +849,7 @@
         "score": null
       },
       "prob_top8": 0.0,
-      "prob_top24": 0.909,
+      "prob_top24": 0.907,
       "prob_final": 0.001,
       "prob_champion": 0.0,
       "status_top8": "alive",
@@ -883,7 +883,7 @@
         "score": null
       },
       "prob_top8": 0.0,
-      "prob_top24": 0.685,
+      "prob_top24": 0.686,
       "prob_final": 0.001,
       "prob_champion": 0.0,
       "status_top8": "alive",
@@ -917,7 +917,7 @@
         "score": null
       },
       "prob_top8": 0.0,
-      "prob_top24": 0.727,
+      "prob_top24": 0.723,
       "prob_final": 0.002,
       "prob_champion": 0.0,
       "status_top8": "alive",
@@ -951,7 +951,7 @@
         "score": null
       },
       "prob_top8": 0.0,
-      "prob_top24": 0.235,
+      "prob_top24": 0.227,
       "prob_final": 0.0,
       "prob_champion": 0.0,
       "status_top8": "alive",
@@ -985,8 +985,8 @@
         "score": null
       },
       "prob_top8": 0.0,
-      "prob_top24": 0.904,
-      "prob_final": 0.026,
+      "prob_top24": 0.906,
+      "prob_final": 0.025,
       "prob_champion": 0.006,
       "status_top8": "alive",
       "status_top24": "alive",
@@ -1053,8 +1053,8 @@
         "score": null
       },
       "prob_top8": 0.0,
-      "prob_top24": 0.763,
-      "prob_final": 0.013,
+      "prob_top24": 0.759,
+      "prob_final": 0.01,
       "prob_champion": 0.002,
       "status_top8": "alive",
       "status_top24": "alive",
@@ -1087,7 +1087,7 @@
         "score": null
       },
       "prob_top8": 0.0,
-      "prob_top24": 0.008,
+      "prob_top24": 0.009,
       "prob_final": 0.0,
       "prob_champion": 0.0,
       "status_top8": "eliminated",
@@ -1121,7 +1121,7 @@
         "score": null
       },
       "prob_top8": 0.0,
-      "prob_top24": 0.001,
+      "prob_top24": 0.002,
       "prob_final": 0.0,
       "prob_champion": 0.0,
       "status_top8": "eliminated",
@@ -1155,7 +1155,7 @@
         "score": null
       },
       "prob_top8": 0.0,
-      "prob_top24": 0.034,
+      "prob_top24": 0.035,
       "prob_final": 0.0,
       "prob_champion": 0.0,
       "status_top8": "eliminated",
@@ -2687,8 +2687,8 @@
       "label": "Champions Path \u2014 CP2",
       "a": "Slovan Bratislava",
       "b": "Mjallby AIF",
-      "prob_a": 0.84,
-      "prob_b": 0.16,
+      "prob_a": 0.839,
+      "prob_b": 0.161,
       "leg_note": "Slovan Bratislava 2-1 Mjallby AIF",
       "resolved": false
     },
@@ -2696,8 +2696,8 @@
       "label": "Champions Path \u2014 CP3",
       "a": "Kairat Almaty",
       "b": "Levski Sofia",
-      "prob_a": 0.297,
-      "prob_b": 0.703,
+      "prob_a": 0.29,
+      "prob_b": 0.71,
       "leg_note": "Levski Sofia 1-0 Kairat Almaty",
       "resolved": false
     },
@@ -2714,8 +2714,8 @@
       "label": "Champions Path \u2014 CP5",
       "a": "NK Celje",
       "b": "Ararat-Armenia",
-      "prob_a": 0.362,
-      "prob_b": 0.638,
+      "prob_a": 0.364,
+      "prob_b": 0.636,
       "leg_note": "Ararat-Armenia 2-1 NK Celje",
       "resolved": false
     },
@@ -2732,8 +2732,8 @@
       "label": "League Path \u2014 LP1",
       "a": "Olympiacos",
       "b": "NEC Nijmegen",
-      "prob_a": 0.778,
-      "prob_b": 0.222,
+      "prob_a": 0.762,
+      "prob_b": 0.238,
       "leg_note": "Olympiacos 0-0 NEC Nijmegen",
       "resolved": false
     },
@@ -2741,8 +2741,8 @@
       "label": "League Path \u2014 LP2",
       "a": "Bodo/Glimt",
       "b": "Union Saint-Gilloise",
-      "prob_a": 0.603,
-      "prob_b": 0.397,
+      "prob_a": 0.587,
+      "prob_b": 0.413,
       "leg_note": "Bodo/Glimt 3-3 Union Saint-Gilloise",
       "resolved": false
     },
@@ -2750,8 +2750,8 @@
       "label": "League Path \u2014 LP3",
       "a": "Fenerbahce",
       "b": "Sturm Graz",
-      "prob_a": 0.67,
-      "prob_b": 0.33,
+      "prob_a": 0.675,
+      "prob_b": 0.325,
       "leg_note": "Fenerbahce 0-0 Sturm Graz",
       "resolved": false
     },
