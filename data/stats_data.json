@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T11:42:22.840487Z",
+  "updated_at": "2026-12-20T16:54:12.517538Z",
   "top_scorers": [
     {
       "rank": 1,
@@ -233,51 +233,51 @@
     {
       "name": "Como",
       "elo_change": "+39",
-      "current_elo": 1722,
+      "current_elo": 1720,
       "trend": "up",
       "note": "#4 in table (4W-1D-1L, 13 pts, GD +14) — outperforming baseline seed"
     },
     {
       "name": "Galatasaray",
-      "elo_change": "+31",
-      "current_elo": 1717,
+      "elo_change": "+30",
+      "current_elo": 1716,
       "trend": "up",
       "note": "#12 in table (3W-1D-2L, 10 pts, GD +0) — outperforming baseline seed"
     },
     {
       "name": "Real Madrid",
       "elo_change": "+27",
-      "current_elo": 2259,
+      "current_elo": 2258,
       "trend": "up",
       "note": "#1 in table (6W-0D-0L, 18 pts, GD +12) — outperforming baseline seed"
     },
     {
-      "name": "Viking",
-      "elo_change": "+26",
-      "current_elo": 1559,
+      "name": "Fenerbahce",
+      "elo_change": "+25",
+      "current_elo": 1756,
       "trend": "up",
-      "note": "#24 in table (2W-1D-3L, 7 pts, GD -2) — outperforming baseline seed"
+      "note": "#17 in table (2W-3D-1L, 9 pts, GD -4) — outperforming baseline seed"
     },
     {
       "name": "Bayern Munich",
       "elo_change": "-46",
-      "current_elo": 2166,
+      "current_elo": 2165,
       "trend": "down",
       "note": "#18 in table (2W-2D-2L, 8 pts, GD +4) — below pre-season projection"
     },
     {
       "name": "Slovan Bratislava",
-      "elo_change": "-41",
-      "current_elo": 1603,
+      "elo_change": "-42",
+      "current_elo": 1602,
       "trend": "down",
       "note": "#36 in table (0W-0D-6L, 0 pts, GD -21) — below pre-season projection"
     },
     {
-      "name": "Feyenoord",
+      "name": "Inter",
       "elo_change": "-32",
-      "current_elo": 1797,
+      "current_elo": 2115,
       "trend": "down",
-      "note": "#34 in table (1W-0D-5L, 3 pts, GD -9) — below pre-season projection"
+      "note": "#13 in table (3W-0D-3L, 9 pts, GD +3) — below pre-season projection"
     }
   ]
 }
