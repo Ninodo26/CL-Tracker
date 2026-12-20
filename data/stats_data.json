@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T16:54:12.517538Z",
+  "updated_at": "2026-12-20T21:09:31.533589Z",
   "top_scorers": [
     {
       "rank": 1,
@@ -232,7 +232,7 @@
   "power_movers": [
     {
       "name": "Como",
-      "elo_change": "+39",
+      "elo_change": "+38",
       "current_elo": 1720,
       "trend": "up",
       "note": "#4 in table (4W-1D-1L, 13 pts, GD +14) — outperforming baseline seed"
@@ -246,8 +246,8 @@
     },
     {
       "name": "Real Madrid",
-      "elo_change": "+27",
-      "current_elo": 2258,
+      "elo_change": "+28",
+      "current_elo": 2257,
       "trend": "up",
       "note": "#1 in table (6W-0D-0L, 18 pts, GD +12) — outperforming baseline seed"
     },
@@ -260,8 +260,8 @@
     },
     {
       "name": "Bayern Munich",
-      "elo_change": "-46",
-      "current_elo": 2165,
+      "elo_change": "-45",
+      "current_elo": 2164,
       "trend": "down",
       "note": "#18 in table (2W-2D-2L, 8 pts, GD +4) — below pre-season projection"
     },
@@ -275,7 +275,7 @@
     {
       "name": "Inter",
       "elo_change": "-32",
-      "current_elo": 2115,
+      "current_elo": 2116,
       "trend": "down",
       "note": "#13 in table (3W-0D-3L, 9 pts, GD +3) — below pre-season projection"
     }
