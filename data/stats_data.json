@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T14:22:32.434451Z",
+  "updated_at": "2026-12-21T22:24:24.278742Z",
   "top_scorers": [
     {
       "rank": 1,
@@ -239,15 +239,15 @@
     },
     {
       "name": "Galatasaray",
-      "elo_change": "+30",
-      "current_elo": 1716,
+      "elo_change": "+31",
+      "current_elo": 1717,
       "trend": "up",
       "note": "#12 in table (3W-1D-2L, 10 pts, GD +0) — outperforming baseline seed"
     },
     {
       "name": "Real Madrid",
       "elo_change": "+27",
-      "current_elo": 2261,
+      "current_elo": 2262,
       "trend": "up",
       "note": "#1 in table (6W-0D-0L, 18 pts, GD +12) — outperforming baseline seed"
     },
