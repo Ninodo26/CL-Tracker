@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T12:44:32.935730Z",
+  "updated_at": "2026-12-27T19:28:00.087701Z",
   "top_scorers": [
     {
       "rank": 1,
@@ -232,8 +232,8 @@
   "power_movers": [
     {
       "name": "Como",
-      "elo_change": "+38",
-      "current_elo": 1720,
+      "elo_change": "+39",
+      "current_elo": 1721,
       "trend": "up",
       "note": "#4 in table (4W-1D-1L, 13 pts, GD +14) — outperforming baseline seed"
     },
